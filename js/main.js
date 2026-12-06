@@ -79,6 +79,31 @@ if (navToggle && navLinks) {
   }));
 }
 
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape" && navLinks && navLinks.classList.contains("is-open")) {
+    navLinks.classList.remove("is-open");
+    navToggle.setAttribute("aria-expanded", "false");
+    navToggle.focus();
+  }
+});
+
+/* ---------- Hero video pause (accessibility) ---------- */
+const heroVideo = $("#heroVideo");
+const heroPause = $("#heroPause");
+if (heroVideo && heroPause) {
+  heroPause.addEventListener("click", () => {
+    const pausing = !heroVideo.paused;
+    if (pausing) heroVideo.pause(); else heroVideo.play();
+    heroPause.textContent = pausing ? "Play background video" : "Pause background video";
+    heroPause.setAttribute("aria-pressed", pausing);
+  });
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    heroVideo.pause();
+    heroPause.textContent = "Play background video";
+    heroPause.setAttribute("aria-pressed", "true");
+  }
+}
+
 /* ---------- Reveal on scroll ---------- */
 const revealObserver = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
@@ -113,18 +138,30 @@ const counterObserver = new IntersectionObserver((entries) => {
 }, { threshold: 0.6 });
 $$("[data-count]").forEach(el => counterObserver.observe(el));
 
-/* ---------- Two terreiros tabs ---------- */
+/* ---------- Two terreiros tabs (keyboard: arrow keys, Home, End) ---------- */
 const terreirosSection = $("#terreiros");
-$$(".tab").forEach(tab => {
-  tab.addEventListener("click", () => {
-    const place = tab.dataset.place;
-    $$(".tab").forEach(t => {
-      const active = t === tab;
-      t.classList.toggle("is-active", active);
-      t.setAttribute("aria-selected", active);
-    });
-    $$(".panel").forEach(p => p.classList.toggle("is-active", p.dataset.panel === place));
-    if (terreirosSection) terreirosSection.dataset.place = place;
+const tabs = $$(".tab");
+function selectTab(tab, focus) {
+  const place = tab.dataset.place;
+  tabs.forEach(t => {
+    const active = t === tab;
+    t.classList.toggle("is-active", active);
+    t.setAttribute("aria-selected", active);
+    t.tabIndex = active ? 0 : -1;
+  });
+  $$(".panel").forEach(p => p.classList.toggle("is-active", p.dataset.panel === place));
+  if (terreirosSection) terreirosSection.dataset.place = place;
+  if (focus) tab.focus();
+}
+tabs.forEach((tab, i) => {
+  tab.addEventListener("click", () => selectTab(tab, false));
+  tab.addEventListener("keydown", e => {
+    let next = null;
+    if (e.key === "ArrowRight") next = tabs[(i + 1) % tabs.length];
+    if (e.key === "ArrowLeft") next = tabs[(i - 1 + tabs.length) % tabs.length];
+    if (e.key === "Home") next = tabs[0];
+    if (e.key === "End") next = tabs[tabs.length - 1];
+    if (next) { e.preventDefault(); selectTab(next, true); }
   });
 });
 
@@ -132,7 +169,10 @@ $$(".tab").forEach(tab => {
 $$(".chip").forEach(chip => {
   chip.addEventListener("click", () => {
     const filter = chip.dataset.filter;
-    $$(".chip").forEach(c => c.classList.toggle("is-active", c === chip));
+    $$(".chip").forEach(c => {
+      c.classList.toggle("is-active", c === chip);
+      c.setAttribute("aria-pressed", c === chip);
+    });
     $$(".gallery__item").forEach(item => {
       const tags = item.dataset.tags.split(" ");
       item.classList.toggle("is-hidden", filter !== "all" && !tags.includes(filter));
@@ -141,7 +181,14 @@ $$(".chip").forEach(chip => {
 });
 
 /* ---------- Glossary accordion ---------- */
-$$(".acc__btn").forEach(btn => {
+$$(".acc__btn").forEach((btn, i) => {
+  const panel = btn.nextElementSibling;
+  if (panel) {
+    panel.id = panel.id || "acc-panel-" + i;
+    btn.setAttribute("aria-controls", panel.id);
+    panel.setAttribute("role", "region");
+    panel.setAttribute("aria-labelledby", btn.id = btn.id || "acc-btn-" + i);
+  }
   btn.addEventListener("click", () => {
     const item = btn.closest(".acc__item");
     const open = item.classList.toggle("is-open");
@@ -155,11 +202,17 @@ const videoBody = $("#videoBody");
 const lightbox = $("#lightbox");
 const lightboxImg = $("#lightboxImg");
 
+let lastFocus = null;
 function openModal(modal) {
   if (!modal) return;
+  lastFocus = document.activeElement;
   modal.classList.add("is-open");
   modal.setAttribute("aria-hidden", "false");
+  modal.setAttribute("role", "dialog");
+  modal.setAttribute("aria-modal", "true");
   document.body.style.overflow = "hidden";
+  const closeBtn = $(".modal__close", modal);
+  if (closeBtn) closeBtn.focus();
 }
 function closeModals() {
   [videoModal, lightbox].forEach(m => {
@@ -169,7 +222,20 @@ function closeModals() {
   });
   if (videoBody) videoBody.innerHTML = "";
   document.body.style.overflow = "";
+  if (lastFocus && typeof lastFocus.focus === "function") lastFocus.focus();
+  lastFocus = null;
 }
+// Keep keyboard focus inside an open modal
+document.addEventListener("keydown", e => {
+  if (e.key !== "Tab") return;
+  const open = $$(".modal.is-open")[0];
+  if (!open) return;
+  const focusable = $$("button, a[href], iframe, video[controls], [tabindex]:not([tabindex='-1'])", open);
+  if (!focusable.length) return;
+  const first = focusable[0], last = focusable[focusable.length - 1];
+  if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+  else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+});
 
 function openVideo(url, title) {
   if (!videoBody) return;
@@ -193,12 +259,16 @@ $$(".clip").forEach(btn =>
   btn.addEventListener("click", () => openVideo(btn.dataset.video, btn.dataset.title)));
 
 $$(".gallery__item").forEach(item => {
-  item.addEventListener("click", () => {
+  function openPhoto() {
     const img = $("img", item);
     if (!img) return;
     lightboxImg.src = img.src;
     lightboxImg.alt = img.alt;
     openModal(lightbox);
+  }
+  item.addEventListener("click", openPhoto);
+  item.addEventListener("keydown", e => {
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openPhoto(); }
   });
 });
 
@@ -248,6 +318,10 @@ if (utmChannel) {
 }
 
 /* ---------- Forms ---------- */
+// If FORM_ENDPOINT is empty but FORM_EMAIL is set, send through FormSubmit (no account needed).
+const FORM_URL = CFG.FORM_ENDPOINT ||
+  (CFG.FORM_EMAIL ? "https://formsubmit.co/ajax/" + encodeURIComponent(CFG.FORM_EMAIL) : "");
+
 function handleForm(form, noteEl, opts) {
   if (!form) return;
   form.addEventListener("submit", async e => {
@@ -256,13 +330,18 @@ function handleForm(form, noteEl, opts) {
     const fields = Object.fromEntries(data.entries());
     const text = Object.entries(fields).map(([k, v]) => `${k}: ${v}`).join("\n");
     track(opts.event, { form: opts.event });
-    if (CFG.FORM_ENDPOINT) {
+    if (FORM_URL) {
+      if (data.get("_honey")) return; // spam trap
+      data.append("_subject", opts.subject(fields));
+      data.append("_captcha", "false");
+      noteEl.textContent = "Sending...";
       try {
-        const res = await fetch(CFG.FORM_ENDPOINT, {
+        const res = await fetch(FORM_URL, {
           method: "POST", headers: { Accept: "application/json" }, body: data
         });
         if (res.ok) { form.reset(); noteEl.textContent = opts.success; return; }
       } catch (err) { /* fall through to email */ }
+      noteEl.textContent = "The form could not send right now. Opening your email app instead.";
     }
     const subject = encodeURIComponent(opts.subject(fields));
     const body = encodeURIComponent(text);

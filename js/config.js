@@ -18,6 +18,11 @@ window.SITE_CONFIG = {
   // Leave empty to keep analytics off. When set, visitors see a consent notice first.
   GA_ID: "",
 
+  // Email that receives form entries through FormSubmit (no account needed).
+  // The first time someone sends a form, FormSubmit emails this address once to confirm it.
+  // Leave empty to open the visitor's email app instead.
+  FORM_EMAIL: "",
+
   // Optional: a form service address (for example a Formspree link) so educator requests
   // arrive as form entries. If empty, the form opens the visitor's email app instead.
   FORM_ENDPOINT: "",

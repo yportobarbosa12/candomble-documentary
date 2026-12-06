@@ -2,6 +2,12 @@
 
 Newest entries at the top. Dates use the Pacific time zone.
 
+## v2.1 (assignment pass)
+- Added favicon set and a 404 page.
+- Accessibility upgrades: skip link, focus styles, contrast fixes, video pause button, keyboard tabs and gallery, modal focus handling, aria-controls. axe-core reports 0 violations.
+- Forms can send in place through FormSubmit when FORM_EMAIL is set in js/config.js, with mailto as the fallback.
+- Tablet testing added. See docs/08 and docs/09.
+
 ## v2.0, December 6, 2026
 
 Marketing and education pages adapted from the Website and Communication Plan sections of the Thesis Plan.

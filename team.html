@@ -5,16 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Team | Candomblé, Roots of Fate</title>
   <meta name="description" content="Meet the people behind and in front of the camera in Candomblé, Roots of Fate.">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <meta name="theme-color" content="#0e2b24">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,900;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="page">
+  <a class="skip-link" href="#top">Skip to main content</a>
   <div class="progress" id="progress"></div>
   <header class="nav is-solid is-fixed-solid" id="nav">
     <a href="index.html" class="nav__logo">Roots of Fate</a>
-    <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
     <nav class="nav__links" id="navLinks">
       <a href="index.html#film">The Film</a>
       <a href="index.html#terreiros">Two Terreiros</a>
@@ -25,7 +30,7 @@
       <a href="index.html#contact" class="btn btn--small">Contact</a>
     </nav>
   </header>
-  <main id="top">
+  <main id="top" tabindex="-1">
     <section class="page-hero">
       <div class="wrap">
         <p class="eyebrow">The Team</p>

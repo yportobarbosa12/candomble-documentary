@@ -8,12 +8,17 @@
   <meta property="og:title" content="Candomblé, Roots of Fate">
   <meta property="og:description" content="Two terreiros. One faith. A documentary by Yasmin Barbosa.">
   <meta property="og:type" content="video.movie">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <meta name="theme-color" content="#0e2b24">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,900;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <a class="skip-link" href="#top">Skip to main content</a>
 
   <!-- Scroll progress bar -->
   <div class="progress" id="progress"></div>
@@ -21,7 +26,7 @@
   <!-- NAVIGATION -->
   <header class="nav" id="nav">
     <a href="#top" class="nav__logo">Roots of Fate</a>
-    <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+    <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
       <span></span><span></span>
     </button>
     <nav class="nav__links" id="navLinks">
@@ -35,12 +40,12 @@
     </nav>
   </header>
 
-  <main id="top">
+  <main id="top" tabindex="-1">
 
     <!-- HERO -->
     <section class="hero" id="hero">
       <!-- To use your own hero video: put a short, silent loop at assets/video/hero.mp4 and a still image at assets/images/hero-poster.jpg -->
-      <video class="hero__video" id="heroVideo" autoplay muted loop playsinline poster="assets/images/hero-poster.jpg">
+      <video class="hero__video" id="heroVideo" autoplay muted loop playsinline aria-hidden="true" tabindex="-1" poster="assets/images/hero-poster.jpg">
         <source src="assets/video/hero.mp4" type="video/mp4">
       </video>
       <div class="hero__overlay"></div>
@@ -58,7 +63,8 @@
           <a href="#film" class="btn btn--ghost">Explore the film</a>
         </div>
       </div>
-      <a href="#film" class="hero__scroll" aria-label="Scroll down"><span></span></a>
+      <a href="#film" class="hero__scroll" aria-label="Scroll down to the film section"><span></span></a>
+      <button class="hero__pause" id="heroPause" type="button" aria-pressed="false">Pause background video</button>
     </section>
 
     <!-- QUICK FACTS (animated counters) -->
@@ -148,12 +154,12 @@
         <p class="eyebrow">Two terreiros</p>
         <h2 class="center">Same faith, two realities</h2>
 
-        <div class="tabs" role="tablist">
-          <button class="tab is-active" role="tab" data-place="bahia" aria-selected="true">Salvador, Bahia</button>
-          <button class="tab" role="tab" data-place="saopaulo" aria-selected="false">São Paulo</button>
+        <div class="tabs" role="tablist" aria-label="Choose a terreiro">
+          <button class="tab is-active" role="tab" id="tab-bahia" aria-controls="panel-bahia" data-place="bahia" aria-selected="true" tabindex="0">Salvador, Bahia</button>
+          <button class="tab" role="tab" id="tab-saopaulo" aria-controls="panel-saopaulo" data-place="saopaulo" aria-selected="false" tabindex="-1">São Paulo</button>
         </div>
 
-        <div class="panel is-active" data-panel="bahia">
+        <div class="panel is-active" id="panel-bahia" role="tabpanel" aria-labelledby="tab-bahia" data-panel="bahia">
           <div class="panel__media">
             <figure class="media media--wide" data-label="Terreiro in Bahia">
               <img src="assets/images/bahia-terreiro.jpg" alt="Terreiro on an island in Salvador, Bahia" onerror="this.remove()">
@@ -170,7 +176,7 @@
           </div>
         </div>
 
-        <div class="panel" data-panel="saopaulo">
+        <div class="panel" id="panel-saopaulo" role="tabpanel" aria-labelledby="tab-saopaulo" data-panel="saopaulo">
           <div class="panel__media">
             <figure class="media media--wide" data-label="Terreiro in São Paulo">
               <img src="assets/images/saopaulo-terreiro.jpg" alt="Terreiro in Itaquera, São Paulo" onerror="this.remove()">
@@ -228,24 +234,24 @@
         <p class="eyebrow">Gallery</p>
         <h2 class="center">Frames from the film</h2>
 
-        <div class="filters" id="filters">
-          <button class="chip is-active" data-filter="all">All</button>
-          <button class="chip" data-filter="bahia">Bahia</button>
-          <button class="chip" data-filter="saopaulo">São Paulo</button>
-          <button class="chip" data-filter="dance">Dance</button>
-          <button class="chip" data-filter="buzios">Búzios</button>
+        <div class="filters" id="filters" role="group" aria-label="Filter photos">
+          <button class="chip is-active" data-filter="all" aria-pressed="true">All</button>
+          <button class="chip" data-filter="bahia" aria-pressed="false">Bahia</button>
+          <button class="chip" data-filter="saopaulo" aria-pressed="false">São Paulo</button>
+          <button class="chip" data-filter="dance" aria-pressed="false">Dance</button>
+          <button class="chip" data-filter="buzios" aria-pressed="false">Búzios</button>
         </div>
 
         <div class="gallery" id="gallery-grid">
           <!-- Replace the files in assets/images/gallery/ and edit the alt text and data-tags -->
-          <figure class="media gallery__item" data-tags="bahia dance" data-label="Photo 01"><img src="assets/images/gallery/01.jpg" alt="Dance in the Bahia terreiro" onerror="this.remove()"></figure>
-          <figure class="media gallery__item gallery__item--wide" data-tags="saopaulo" data-label="Photo 02"><img src="assets/images/gallery/02.jpg" alt="Terreiro in São Paulo" onerror="this.remove()"></figure>
-          <figure class="media gallery__item" data-tags="buzios bahia" data-label="Photo 03"><img src="assets/images/gallery/03.jpg" alt="Game of búzios" onerror="this.remove()"></figure>
-          <figure class="media gallery__item gallery__item--tall" data-tags="dance saopaulo" data-label="Photo 04"><img src="assets/images/gallery/04.jpg" alt="Ceremony in São Paulo" onerror="this.remove()"></figure>
-          <figure class="media gallery__item" data-tags="bahia" data-label="Photo 05"><img src="assets/images/gallery/05.jpg" alt="Island in Salvador" onerror="this.remove()"></figure>
-          <figure class="media gallery__item" data-tags="buzios saopaulo" data-label="Photo 06"><img src="assets/images/gallery/06.jpg" alt="Búzios reading in São Paulo" onerror="this.remove()"></figure>
-          <figure class="media gallery__item gallery__item--wide" data-tags="dance bahia" data-label="Photo 07"><img src="assets/images/gallery/07.jpg" alt="Followers dancing" onerror="this.remove()"></figure>
-          <figure class="media gallery__item" data-tags="saopaulo" data-label="Photo 08"><img src="assets/images/gallery/08.jpg" alt="Itaquera street" onerror="this.remove()"></figure>
+          <figure class="media gallery__item" data-tags="bahia dance" data-label="Photo 01" tabindex="0" role="button" aria-label="Enlarge photo: Dance in the Bahia terreiro"><img src="assets/images/gallery/01.jpg" alt="Dance in the Bahia terreiro" onerror="this.remove()"></figure>
+          <figure class="media gallery__item gallery__item--wide" data-tags="saopaulo" data-label="Photo 02" tabindex="0" role="button" aria-label="Enlarge photo: Terreiro in São Paulo"><img src="assets/images/gallery/02.jpg" alt="Terreiro in São Paulo" onerror="this.remove()"></figure>
+          <figure class="media gallery__item" data-tags="buzios bahia" data-label="Photo 03" tabindex="0" role="button" aria-label="Enlarge photo: Game of búzios"><img src="assets/images/gallery/03.jpg" alt="Game of búzios" onerror="this.remove()"></figure>
+          <figure class="media gallery__item gallery__item--tall" data-tags="dance saopaulo" data-label="Photo 04" tabindex="0" role="button" aria-label="Enlarge photo: Ceremony in São Paulo"><img src="assets/images/gallery/04.jpg" alt="Ceremony in São Paulo" onerror="this.remove()"></figure>
+          <figure class="media gallery__item" data-tags="bahia" data-label="Photo 05" tabindex="0" role="button" aria-label="Enlarge photo: Island in Salvador"><img src="assets/images/gallery/05.jpg" alt="Island in Salvador" onerror="this.remove()"></figure>
+          <figure class="media gallery__item" data-tags="buzios saopaulo" data-label="Photo 06" tabindex="0" role="button" aria-label="Enlarge photo: Búzios reading in São Paulo"><img src="assets/images/gallery/06.jpg" alt="Búzios reading in São Paulo" onerror="this.remove()"></figure>
+          <figure class="media gallery__item gallery__item--wide" data-tags="dance bahia" data-label="Photo 07" tabindex="0" role="button" aria-label="Enlarge photo: Followers dancing"><img src="assets/images/gallery/07.jpg" alt="Followers dancing" onerror="this.remove()"></figure>
+          <figure class="media gallery__item" data-tags="saopaulo" data-label="Photo 08" tabindex="0" role="button" aria-label="Enlarge photo: Itaquera street"><img src="assets/images/gallery/08.jpg" alt="Itaquera street" onerror="this.remove()"></figure>
         </div>
       </div>
     </section>
@@ -353,8 +359,9 @@
         </div>
         <!-- The receiving email is set in js/config.js (CONTACT_EMAIL) -->
         <form class="form reveal" id="contactForm">
-          <label>Name <input type="text" name="name" required></label>
-          <label>Email <input type="email" name="email" required></label>
+          <input type="text" name="_honey" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label>Name <input type="text" name="name" autocomplete="name" required></label>
+          <label>Email <input type="email" name="email" autocomplete="email" required></label>
           <label>Message <textarea name="message" rows="5" required></textarea></label>
           <button type="submit" class="btn btn--dark">Send message</button>
           <p class="form__note" id="formNote" aria-live="polite"></p>
