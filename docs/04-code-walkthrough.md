@@ -69,7 +69,7 @@ The `figure` has a colored gradient and shows the `data-label` text. If the imag
 From version 2 the settings live in `js/config.js`, not in this file. Earlier versions had two settings at the top:
 
 ```js
-const CONTACT_EMAIL = "yasmin@example.com";  // change to the real email
+const CONTACT_EMAIL = "yportobarbosa@unr.edu";  // change to the real email
 const TRAILER_URL = "";                       // paste a YouTube or Vimeo embed link
 ```
 
