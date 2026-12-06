@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Partner Toolkit | Candomblé, Roots of Fate</title>
+  <meta name="description" content="Trailer, poster, captions and tracked links for partners who want to share Candomblé, Roots of Fate.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,900;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page">
+  <div class="progress" id="progress"></div>
+  <header class="nav is-solid is-fixed-solid" id="nav">
+    <a href="index.html" class="nav__logo">Roots of Fate</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav__links" id="navLinks">
+      <a href="index.html#film">The Film</a>
+      <a href="index.html#terreiros">Two Terreiros</a>
+      <a href="team.html">The Team</a>
+      <a href="index.html#gallery">Gallery</a>
+      <a href="learn.html">Learn</a>
+      <a href="educators.html">For Educators</a>
+      <a href="index.html#contact" class="btn btn--small">Contact</a>
+    </nav>
+  </header>
+  <main id="top">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow">Partner Toolkit</p>
+        <h1>Share the film</h1>
+        <p class="lead">Everything a partner needs to post about the film in a few minutes: the trailer, the poster, ready-to-use captions and a link that shows which channel brought each visitor.</p>
+      </div>
+    </section>
+
+    <section class="section section--sand">
+      <div class="wrap">
+        <p class="eyebrow eyebrow--dark">What is in the kit</p>
+        <h2 class="center">Four things to share</h2>
+        <div class="kit">
+          <article class="kit__item reveal">
+            <figure class="media media--wide" data-label="Trailer"></figure>
+            <h3>1. The trailer</h3>
+            <p>The trailer is the only public video during the festival run.</p>
+            <button class="btn btn--small btn--dark" data-open-trailer>Watch the trailer</button>
+          </article>
+          <article class="kit__item reveal">
+            <figure class="media media--poster" data-label="Poster"><img src="assets/images/poster.jpg" alt="Poster of Candomblé, Roots of Fate" onerror="this.remove()"></figure>
+            <h3>2. The poster</h3>
+            <p>High resolution file for social media and print.</p>
+            <a class="btn btn--small btn--dark" href="assets/images/poster.jpg" download data-download="poster.jpg">Download the poster</a>
+          </article>
+          <article class="kit__item reveal">
+            <h3>3. Captions</h3>
+            <p>Short texts for Instagram, LinkedIn and newsletters. Copy, paste and adapt to your own voice.</p>
+            <a class="btn btn--small btn--dark" href="#captions">See the captions</a>
+          </article>
+          <article class="kit__item reveal">
+            <h3>4. A tracked link</h3>
+            <p>Build a link for your channel so we can see how many visitors it brings.</p>
+            <a class="btn btn--small btn--dark" href="#links">Build your link</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--forest" id="captions">
+      <div class="wrap wrap--narrow">
+        <p class="eyebrow">Captions</p>
+        <h2 class="center">Ready to post</h2>
+        <div class="captions">
+          <article class="caption reveal">
+            <div class="caption__head"><h3>Instagram</h3><button class="btn btn--small btn--dark" data-copy="capInsta">Copy</button></div>
+            <div class="caption__text" id="capInsta">Two terreiros, one faith. Candomblé, Roots of Fate is a 14 minute documentary that follows the religion from Salvador, Bahia to Itaquera, São Paulo, and shows how the same faith is lived in two very different places. Watch the trailer and tell us what you think. Link in bio.<br><br>#Candomble #RootsOfFate #Documentary #Brazil</div>
+          </article>
+          <article class="caption reveal">
+            <div class="caption__head"><h3>LinkedIn</h3><button class="btn btn--small btn--dark" data-copy="capLinked">Copy</button></div>
+            <div class="caption__text" id="capLinked">I want to share Candomblé, Roots of Fate, a 14 minute documentary by Yasmin Barbosa. It follows two terreiros, one in Salvador, Bahia and one in São Paulo, and looks at how an Afro-Brazilian religion is practiced, danced and defended. The trailer is open to everyone, and educators can request the full film for class. Details and a discussion guide are on the film&#x27;s website.</div>
+          </article>
+          <article class="caption reveal">
+            <div class="caption__head"><h3>Newsletter</h3><button class="btn btn--small btn--dark" data-copy="capNews">Copy</button></div>
+            <div class="caption__text" id="capNews">New documentary: Candomblé, Roots of Fate. Filmmaker Yasmin Barbosa spent 2024 filming in two terreiros, in Salvador and in São Paulo, to show how the religion is lived in each place and how it faces intolerance. The trailer and a free discussion guide for educators are available on the film&#x27;s website.</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--sand" id="links">
+      <div class="wrap wrap--narrow">
+        <p class="eyebrow eyebrow--dark">Tracked link</p>
+        <h2>Build a link for your channel</h2>
+        <p class="lead">Each channel gets its own link. A short code at the end of the link, called a UTM, shows which channel each visitor came from. Choose your channel and copy the link.</p>
+        <div class="builder">
+          <label>Channel
+            <select id="utmChannel">
+              <option value="instagram|social">Instagram</option>
+              <option value="linkedin|social">LinkedIn</option>
+              <option value="partner-newsletter|email">Partner newsletter</option>
+              <option value="department-email|email">Department email</option>
+              <option value="youtube|video">YouTube description</option>
+              <option value="news-story|earned">News story</option>
+              <option value="educator-email|email">Educator email</option>
+            </select>
+          </label>
+          <label>Campaign <input type="text" id="utmCampaign"></label>
+          <div class="builder__out">
+            <code id="utmOutput"></code>
+            <button class="btn btn--small btn--dark" data-copy="utmOutput">Copy</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark">
+      <div class="wrap wrap--narrow">
+        <p class="eyebrow">Sharing guidelines</p>
+        <h2 class="center">Before you post</h2>
+        <ul class="rules">
+          <li>Share the trailer, the poster and the captions. Please do not repost the full film.</li>
+          <li>Credit the film as <em>Candomblé, Roots of Fate</em>, a documentary by Yasmin Barbosa.</li>
+          <li>Use the tracked link so the film can see which channels work.</li>
+          <li>Treat the people and the faith in the film with respect.</li>
+        </ul>
+        <p class="center"><a class="btn" href="index.html#contact">Questions? Write to us</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <strong>Candomblé, Roots of Fate</strong>
+      <span>A documentary by Yasmin Barbosa</span>
+    </div>
+    <div class="footer__links">
+      <a href="index.html#film">The Film</a>
+      <a href="team.html">The Team</a>
+      <a href="learn.html">Learn</a>
+      <a href="educators.html">For Educators</a>
+      <a href="toolkit.html">Partner Toolkit</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+    <p class="footer__copy">&copy; <span id="year">2026</span> Yasmin Barbosa. All rights reserved.</p>
+  </footer>
+
+  <div class="modal" id="videoModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__box">
+      <button class="modal__close" data-close aria-label="Close">&times;</button>
+      <div class="modal__body" id="videoBody"></div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

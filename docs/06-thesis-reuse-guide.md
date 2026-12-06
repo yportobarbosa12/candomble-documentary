@@ -24,9 +24,18 @@ The site was built so that the structure stays and only the content changes.
 | `js/main.js` | `CONTACT_EMAIL` and `TRAILER_URL` |
 | `assets/` | All photos and videos |
 
+## Pages to adapt for the thesis (*Winter on the Water*)
+
+| Candomblé page | Thesis version |
+|---|---|
+| `team.html` | Katie Senft, Emily Carlson, Carina Seitz and Veronica Nava (to be confirmed) |
+| `learn.html` | "The science": how Lake Tahoe breathes, with a link to TEON's live data |
+| `educators.html` | Same structure: discussion guide, research PDF, private link request form |
+| `toolkit.html` | Partner toolkit for the Tahoe Institute, TEON, the Biology Department, the Reynolds School of Journalism and NV Energy |
+| `js/config.js` | New email, trailer, analytics ID and campaign name |
+
 ## What to add for the thesis
 
-- A page or section for the marketing and distribution plan
 - Festival strategy and screening list
 - Press kit download (PDF)
 - Newsletter signup

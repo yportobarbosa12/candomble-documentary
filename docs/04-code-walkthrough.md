@@ -11,6 +11,19 @@ assets/video/     hero.mp4, the silent loop for the top of the page
 docs/             This documentation
 ```
 
+## Pages added in version 2
+
+| File | Purpose |
+|---|---|
+| `team.html` | People in the film and the director |
+| `learn.html` | Plain language guide to Candomblé with a glossary accordion |
+| `educators.html` | Guides, questions and the request form for a private link |
+| `toolkit.html` | Partner kit: trailer, poster, captions, tracked link builder |
+| `js/config.js` | Settings: email, trailer, analytics ID, form address, campaign name |
+| `assets/downloads/` | The two PDF guides |
+
+All pages share `css/style.css` and `js/main.js`. Each block in `main.js` checks that its elements exist, so one file serves every page.
+
 ## index.html, section by section
 
 Each section is wrapped in a `<section>` with an `id`, and the navigation links jump to those ids.
@@ -53,7 +66,7 @@ The `figure` has a colored gradient and shows the `data-label` text. If the imag
 
 ## js/main.js
 
-Two settings at the top:
+From version 2 the settings live in `js/config.js`, not in this file. Earlier versions had two settings at the top:
 
 ```js
 const CONTACT_EMAIL = "yasmin@example.com";  // change to the real email

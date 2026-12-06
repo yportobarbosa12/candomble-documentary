@@ -2,6 +2,21 @@
 
 Newest entries at the top. Dates use the Pacific time zone.
 
+## v2.0, December 6, 2026
+
+Marketing and education pages adapted from the Website and Communication Plan sections of the Thesis Plan.
+
+- New page `team.html`: people in the film and the director
+- New page `learn.html`: what Candomblé is, interactive glossary, the two places, religious freedom, background PDF (adapted from "The science" page of the thesis plan)
+- New page `educators.html`: discussion guide, background guide, questions in an accordion, private link request form
+- New page `toolkit.html`: partner toolkit with trailer, poster, captions for Instagram, LinkedIn and newsletters, and a UTM link builder
+- New PDFs in `assets/downloads/`: `discussion-guide.pdf` and `background-guide.pdf`
+- Home page: navigation now links to all pages, poster figure next to the film still, screenings section rewritten with the festival notice (only the trailer is public), link to the full team page
+- New `js/config.js` holds the contact email, trailer link, analytics ID, form address and campaign name
+- `js/main.js` rewritten so it works on every page; added opt-in Google Analytics with a consent notice, event tracking, copy buttons, the UTM builder, the accordion and the educator request form
+- `css/style.css`: styles for inner pages, accordion, resources, toolkit, link builder and the consent notice
+- Added `docs/07-marketing-plan.md` and v2 screenshots
+
 ## v1.1, November 19, 2026
 
 - Added the `docs/` folder with the full project documentation and screenshots of version 1

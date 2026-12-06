@@ -1,0 +1,27 @@
+/* ==========================================================
+   Site settings. This is the only file you need to edit for
+   email, links and analytics. For a new film, change these values.
+   ========================================================== */
+
+window.SITE_CONFIG = {
+  // Public address of the site (used by the link builder on the toolkit page)
+  SITE_URL: "https://yportobarbosa12.github.io/candomble-documentary/",
+
+  // Email that receives messages and educator requests
+  CONTACT_EMAIL: "yasmin@example.com",
+
+  // Trailer: a YouTube or Vimeo EMBED link, or a local file like "assets/video/trailer.mp4"
+  // Example: "https://www.youtube.com/embed/VIDEO_ID"
+  TRAILER_URL: "",
+
+  // Optional: Google Analytics 4 measurement ID, for example "G-XXXXXXXXXX".
+  // Leave empty to keep analytics off. When set, visitors see a consent notice first.
+  GA_ID: "",
+
+  // Optional: a form service address (for example a Formspree link) so educator requests
+  // arrive as form entries. If empty, the form opens the visitor's email app instead.
+  FORM_ENDPOINT: "",
+
+  // Name used in tracked links (UTM campaign)
+  CAMPAIGN: "roots-of-fate-launch"
+};

@@ -33,6 +33,17 @@ Tip: export photos at about 1600 px on the long side as JPG. Keep each file unde
 - [ ] Marketing and promotion plan page, if the class rubric asks for it
 - [ ] Check every item against the professor's rubric
 
+## Added in version 2
+
+- [ ] `assets/images/poster.jpg`: final poster (2:3). Used on the home page and the toolkit download
+- [ ] Review `learn.html` and both PDFs against the film's own sources and add the source list
+- [ ] Review the discussion questions and adapt them to the final cut
+- [ ] `GA_ID` in `js/config.js` if analytics will be used
+- [ ] `FORM_ENDPOINT` in `js/config.js` if educator requests should arrive as form entries (otherwise the form opens the email app)
+- [ ] Link to a short feedback form for faculty, to add on `educators.html`
+- [ ] Decide which partners will receive the toolkit and ask permission before naming any terreiro
+- [ ] Replace the placeholder roles and bios on `team.html`
+
 ## Rights
 
 - [ ] Confirm permission from everyone who appears in photos and video, especially in the terreiros

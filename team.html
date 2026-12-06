@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Team | Candomblé, Roots of Fate</title>
+  <meta name="description" content="Meet the people behind and in front of the camera in Candomblé, Roots of Fate.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,900;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page">
+  <div class="progress" id="progress"></div>
+  <header class="nav is-solid is-fixed-solid" id="nav">
+    <a href="index.html" class="nav__logo">Roots of Fate</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav__links" id="navLinks">
+      <a href="index.html#film">The Film</a>
+      <a href="index.html#terreiros">Two Terreiros</a>
+      <a href="team.html" aria-current="page">The Team</a>
+      <a href="index.html#gallery">Gallery</a>
+      <a href="learn.html">Learn</a>
+      <a href="educators.html">For Educators</a>
+      <a href="index.html#contact" class="btn btn--small">Contact</a>
+    </nav>
+  </header>
+  <main id="top">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow">The Team</p>
+        <h1>The people of the film</h1>
+        <p class="lead">A documentary is built by the people who share their story and the people who film it. Here are the voices you will meet in Candomblé, Roots of Fate.</p>
+      </div>
+    </section>
+
+    <section class="section section--sand">
+      <div class="wrap">
+        <p class="eyebrow eyebrow--dark">In front of the camera</p>
+        <h2 class="center">Voices of the terreiros</h2>
+        <!-- TODO: replace each role and short bio with the real information -->
+        <div class="people">
+          <article class="person reveal">
+            <figure class="media media--portrait" data-label="Miguel Rosas"><img src="assets/images/miguel-rosas.jpg" alt="Miguel Rosas" onerror="this.remove()"></figure>
+            <h3>Miguel Rosas</h3>
+            <p class="person__role">Featured in the film</p>
+            <p>His role and a short biography will be added here.</p>
+          </article>
+          <article class="person reveal">
+            <figure class="media media--portrait" data-label="Júnior"><img src="assets/images/junior.jpg" alt="Júnior" onerror="this.remove()"></figure>
+            <h3>Júnior</h3>
+            <p class="person__role">Featured in the film</p>
+            <p>His role and a short biography will be added here.</p>
+          </article>
+          <article class="person reveal">
+            <figure class="media media--portrait" data-label="The community"><img src="assets/images/community.jpg" alt="Followers of the terreiro" onerror="this.remove()"></figure>
+            <h3>The community</h3>
+            <p class="person__role">Followers of both terreiros</p>
+            <p>The film is also made of the many people who keep the two houses alive, from elders to the youngest followers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--forest">
+      <div class="wrap statement">
+        <figure class="media media--portrait statement__photo reveal" data-label="Yasmin Barbosa"><img src="assets/images/director.jpg" alt="Yasmin Barbosa, director and editor" onerror="this.remove()"></figure>
+        <div class="reveal">
+          <p class="eyebrow">Behind the camera</p>
+          <h2>Yasmin Barbosa</h2>
+          <p class="person__role person__role--light">Director and editor</p>
+          <p>Yasmin directed and edited the film, which was shot in 2024 in Salvador, Bahia and in São Paulo. A longer biography will be added here.</p>
+          <a href="index.html#contact" class="btn">Get in touch</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <strong>Candomblé, Roots of Fate</strong>
+      <span>A documentary by Yasmin Barbosa</span>
+    </div>
+    <div class="footer__links">
+      <a href="index.html#film">The Film</a>
+      <a href="team.html">The Team</a>
+      <a href="learn.html">Learn</a>
+      <a href="educators.html">For Educators</a>
+      <a href="toolkit.html">Partner Toolkit</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+    <p class="footer__copy">&copy; <span id="year">2026</span> Yasmin Barbosa. All rights reserved.</p>
+  </footer>
+
+  <div class="modal" id="videoModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__box">
+      <button class="modal__close" data-close aria-label="Close">&times;</button>
+      <div class="modal__body" id="videoBody"></div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

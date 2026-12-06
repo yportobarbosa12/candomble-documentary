@@ -10,6 +10,7 @@ This folder records every step of building the website for *Candomblé, Roots of
 | [04-code-walkthrough.md](04-code-walkthrough.md) | What each file and each section of the code does |
 | [05-content-and-media-checklist.md](05-content-and-media-checklist.md) | Every text, photo and video still needed |
 | [06-thesis-reuse-guide.md](06-thesis-reuse-guide.md) | How to turn this site into the Lake Tahoe documentary site |
+| [07-marketing-plan.md](07-marketing-plan.md) | The thesis communication plan adapted to this film: audiences, PESO, toolkit, educators, festivals, measurement |
 | [CHANGELOG.md](CHANGELOG.md) | Dated list of every change |
 | [screenshots/](screenshots/) | Images of each version of the site |
 

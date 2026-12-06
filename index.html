@@ -25,13 +25,13 @@
       <span></span><span></span>
     </button>
     <nav class="nav__links" id="navLinks">
-      <a href="#film">The Film</a>
-      <a href="#terreiros">Two Terreiros</a>
-      <a href="#people">People</a>
-      <a href="#gallery">Gallery</a>
-      <a href="#statement">Director</a>
-      <a href="#screenings">Screenings</a>
-      <a href="#contact" class="btn btn--small">Contact</a>
+      <a href="index.html#film">The Film</a>
+      <a href="index.html#terreiros">Two Terreiros</a>
+      <a href="team.html">The Team</a>
+      <a href="index.html#gallery">Gallery</a>
+      <a href="learn.html">Learn</a>
+      <a href="educators.html">For Educators</a>
+      <a href="index.html#contact" class="btn btn--small">Contact</a>
     </nav>
   </header>
 
@@ -100,9 +100,13 @@
             <span class="btn__icon">&#9654;</span> Watch the trailer
           </button>
         </div>
-        <div class="split__media reveal">
+        <div class="split__media split__media--duo reveal">
           <figure class="media media--tall" data-label="Film still">
             <img src="assets/images/film-still.jpg" alt="Still from Candomblé, Roots of Fate" onerror="this.remove()">
+          </figure>
+          <!-- Poster: save the final poster as assets/images/poster.jpg -->
+          <figure class="media media--poster" data-label="Official poster">
+            <img src="assets/images/poster.jpg" alt="Official poster of Candomblé, Roots of Fate" onerror="this.remove()">
           </figure>
         </div>
       </div>
@@ -214,6 +218,7 @@
             <p class="person__role">Followers of both terreiros</p>
           </article>
         </div>
+        <p class="center" style="margin-top:40px"><a href="team.html" class="btn btn--dark">Meet the full team</a></p>
       </div>
     </section>
 
@@ -291,15 +296,21 @@
       <div class="wrap">
         <p class="eyebrow">Screenings and festivals</p>
         <h2 class="center">Bring the film to your community</h2>
-        <div class="cards cards--two">
+        <div class="cards cards--three">
           <article class="card reveal">
-            <h3>Upcoming screenings</h3>
-            <p>Dates and venues will be announced here. Check back soon or join the mailing list below.</p>
+            <h3>Watch the trailer</h3>
+            <p>The trailer is public. During the festival run, the full film is shared only through private links.</p>
+            <button class="btn btn--small" data-open-trailer>Play trailer</button>
           </article>
           <article class="card reveal">
-            <h3>Request a screening</h3>
-            <p>Teaching a class, running a community space or organizing an event? Write to us and we will help you host the film.</p>
-            <a href="#contact" class="btn btn--small">Get in touch</a>
+            <h3>Teach with the film</h3>
+            <p>Faculty can read the discussion guide, download the background guide and request a private link to show the full film in class.</p>
+            <a href="educators.html" class="btn btn--small">For educators</a>
+          </article>
+          <article class="card reveal">
+            <h3>Share the film</h3>
+            <p>Organizations with an audience can use a ready-made kit with the trailer, poster, captions and tracked links.</p>
+            <a href="toolkit.html" class="btn btn--small">Partner toolkit</a>
           </article>
         </div>
       </div>
@@ -340,7 +351,7 @@
           <h2>Let's talk about the film</h2>
           <p class="lead">Press, screenings, schools and collaborations are all welcome.</p>
         </div>
-        <!-- Change the email in js/main.js (search for CONTACT_EMAIL) -->
+        <!-- The receiving email is set in js/config.js (CONTACT_EMAIL) -->
         <form class="form reveal" id="contactForm">
           <label>Name <input type="text" name="name" required></label>
           <label>Email <input type="email" name="email" required></label>
@@ -359,10 +370,12 @@
       <span>A documentary by Yasmin Barbosa</span>
     </div>
     <div class="footer__links">
-      <a href="#film">The Film</a>
-      <a href="#gallery">Gallery</a>
-      <a href="#screenings">Screenings</a>
-      <a href="#contact">Contact</a>
+      <a href="index.html#film">The Film</a>
+      <a href="team.html">The Team</a>
+      <a href="learn.html">Learn</a>
+      <a href="educators.html">For Educators</a>
+      <a href="toolkit.html">Partner Toolkit</a>
+      <a href="index.html#contact">Contact</a>
     </div>
     <p class="footer__copy">&copy; <span id="year">2026</span> Yasmin Barbosa. All rights reserved.</p>
   </footer>
@@ -385,6 +398,7 @@
     </div>
   </div>
 
+  <script src="js/config.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
