@@ -44,8 +44,8 @@
 
     <!-- HERO -->
     <section class="hero" id="hero">
-      <!-- To use your own hero video: put a short, silent loop at assets/video/hero.mp4 and a still image at assets/images/hero-poster.jpg -->
-      <video class="hero__video" id="heroVideo" autoplay muted loop playsinline aria-hidden="true" tabindex="-1" poster="assets/images/hero-poster.jpg">
+      <!-- Hero video: put a short, silent loop at assets/video/hero.mp4 (optional still: add poster="assets/images/hero-poster.jpg" to the video tag) -->
+      <video class="hero__video" id="heroVideo" autoplay muted loop playsinline aria-hidden="true" tabindex="-1">
         <source src="assets/video/hero.mp4" type="video/mp4">
       </video>
       <div class="hero__overlay"></div>
@@ -106,14 +106,72 @@
             <span class="btn__icon">&#9654;</span> Watch the trailer
           </button>
         </div>
-        <div class="split__media split__media--duo reveal">
-          <figure class="media media--tall" data-label="Film still">
-            <img src="assets/images/film-still.jpg" alt="A religious leader reaches for leaves in the forest" onerror="this.remove()">
+        <div class="split__media reveal">
+          <figure class="film__archive">
+            <div class="media media--wide" data-label="Filhas de santo" data-lightbox tabindex="0" role="button" aria-label="Enlarge photo: Filhas de santo in an early photograph">
+              <img src="assets/images/archive/filhas-de-santo-early-photo.jpg" alt="Early sepia photograph of a group of women in white skirts and head wraps, the filhas de santo" onerror="this.remove()">
+            </div>
+            <figcaption>Filhas de santo, daughters of the terreiro, in an early photograph. Candomblé grew from African traditions kept alive in Brazil.</figcaption>
           </figure>
-          <!-- Poster: save the final poster as assets/images/poster.jpg -->
-          <figure class="media media--poster" data-label="Official poster">
-            <img src="assets/images/poster.jpg" alt="Official poster of Candomblé, Roots of Fate" onerror="this.remove()">
-          </figure>
+          <div class="split__media--duo">
+            <figure class="media media--tall" data-label="Film still" data-lightbox tabindex="0" role="button" aria-label="Enlarge photo: A religious leader reaches for leaves in the forest">
+              <img src="assets/images/film-still.jpg" alt="A religious leader reaches for leaves in the forest" onerror="this.remove()">
+            </figure>
+            <!-- Poster: save the final poster as assets/images/poster.jpg -->
+            <figure class="media media--poster" data-label="Official poster">
+              <img src="assets/images/poster.jpg" alt="Official poster of Candomblé, Roots of Fate" onerror="this.remove()">
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROOTS IN TIME (interactive) -->
+    <section class="section section--dark roots" id="roots">
+      <div class="wrap wrap--wide">
+        <p class="eyebrow">Roots in time</p>
+        <h2 class="center">How the faith took root</h2>
+        <div class="era-track" role="tablist" aria-label="Choose a moment in history">
+          <button class="era is-active" role="tab" id="era-tab-1" aria-controls="era-1" aria-selected="true" tabindex="0"><span class="era__year">1500</span><span class="era__name">Arrival</span></button>
+          <button class="era" role="tab" id="era-tab-2" aria-controls="era-2" aria-selected="false" tabindex="-1"><span class="era__year">1550 to 1850</span><span class="era__name">The crossing</span></button>
+          <button class="era" role="tab" id="era-tab-3" aria-controls="era-3" aria-selected="false" tabindex="-1"><span class="era__year">1800s</span><span class="era__name">First terreiros</span></button>
+          <button class="era" role="tab" id="era-tab-4" aria-controls="era-4" aria-selected="false" tabindex="-1"><span class="era__year">1888</span><span class="era__name">After abolition</span></button>
+          <button class="era" role="tab" id="era-tab-5" aria-controls="era-5" aria-selected="false" tabindex="-1"><span class="era__year">1976</span><span class="era__name">A new chapter</span></button>
+        </div>
+        <div class="era-panel is-active" id="era-1" role="tabpanel" aria-labelledby="era-tab-1">
+          <figure class="media roots__img" data-label="1500" data-lightbox tabindex="0" role="button" aria-label="Enlarge image: The Portuguese arrival, painting"><img src="assets/images/archive/cabral-landing-painting.jpg" alt="Painting of Portuguese ships and a landing party meeting Indigenous people on a Brazilian beach" onerror="this.remove()"></figure>
+          <div class="era-panel__text">
+            <h3>The Portuguese arrive</h3>
+            <p>Portuguese ships reach the coast of Brazil in 1500. Colonization begins, and with it a demand for forced labor that would reshape the continent.</p>
+          </div>
+        </div>
+        <div class="era-panel" id="era-2" role="tabpanel" aria-labelledby="era-tab-2">
+          <figure class="media roots__img" data-label="1550 to 1850" data-lightbox tabindex="0" role="button" aria-label="Enlarge image: Portuguese chart of the Brazilian coast"><img src="assets/images/archive/portuguese-chart-brazil-coast.jpg" alt="Sixteenth-century Portuguese nautical chart of the Brazilian coast with illustrated scenes" onerror="this.remove()"></figure>
+          <div class="era-panel__text">
+            <h3>The Atlantic crossing</h3>
+            <p>For about three centuries, millions of Africans were taken to Brazil in bondage. They came from many peoples, among them Yoruba, Fon and Bantu, and they carried languages, songs and ways of honoring the sacred.</p>
+          </div>
+        </div>
+        <div class="era-panel" id="era-3" role="tabpanel" aria-labelledby="era-tab-3">
+          <figure class="media roots__img" data-label="1800s" data-lightbox tabindex="0" role="button" aria-label="Enlarge image: Illustration of a community dancing"><img src="assets/images/archive/enslaved-people-dancing-illustration.jpg" alt="Black and white illustration of a community dancing outside a house" onerror="this.remove()"></figure>
+          <div class="era-panel__text">
+            <h3>The first terreiros</h3>
+            <p>In early nineteenth-century Bahia, African and Afro-Brazilian communities begin to gather in terreiros, sacred houses where memory could be kept alive. Music, dance and offerings held people together even when the police tried to shut down drumming.</p>
+          </div>
+        </div>
+        <div class="era-panel" id="era-4" role="tabpanel" aria-labelledby="era-tab-4">
+          <figure class="media roots__img" data-label="1888" data-lightbox tabindex="0" role="button" aria-label="Enlarge image: Filhas de santo in an early photograph"><img src="assets/images/archive/filhas-de-santo-early-photo.jpg" alt="Early sepia photograph of a group of women in white skirts and head wraps" onerror="this.remove()"></figure>
+          <div class="era-panel__text">
+            <h3>Freedom on paper</h3>
+            <p>Brazil ends slavery in 1888, the last country in the Americas to do so. Practitioners were still treated as suspects, and terreiros faced police raids and demands for permits for decades.</p>
+          </div>
+        </div>
+        <div class="era-panel" id="era-5" role="tabpanel" aria-labelledby="era-tab-5">
+          <figure class="media roots__img" data-label="1976" data-lightbox tabindex="0" role="button" aria-label="Enlarge image: Offering day at the sea"><img src="assets/images/gallery/rio-vermelho-offering-sea.jpg" alt="Boats and a crowd on the rocks at the shore, with offerings floating in the water" onerror="this.remove()"></figure>
+          <div class="era-panel__text">
+            <h3>A permit no longer required</h3>
+            <p>Until 1976, terreiros in Bahia had to ask the police for permission to hold ceremonies. A state decree that year ended the requirement, and the 1988 Constitution later guaranteed freedom of religion. Even so, intolerance is still part of daily life for many practitioners.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -146,6 +204,14 @@
           </article>
         </div>
       </div>
+    </section>
+
+    <!-- PHOTO BAND 1 -->
+    <section class="band" data-band aria-label="Photograph: Flowers for the offering">
+      <figure class="band__media" data-label="Flowers for the offering" data-lightbox tabindex="0" role="button" aria-label="Enlarge photo: Flowers for the offering">
+        <img src="assets/images/gallery/flower-basket.jpg" alt="A yellow basket of lilies and roses carried on a head against a blue sky" loading="lazy" onerror="this.remove()">
+      </figure>
+      <div class="band__caption"><p class="eyebrow">Offerings</p><p class="band__text">Flowers carried to the water</p></div>
     </section>
 
     <!-- TWO TERREIROS (interactive) -->
@@ -228,6 +294,14 @@
       </div>
     </section>
 
+    <!-- PHOTO BAND 2 -->
+    <section class="band" data-band aria-label="Photograph: Cowrie shells and beads">
+      <figure class="band__media" data-label="Cowrie shells and beads" data-lightbox tabindex="0" role="button" aria-label="Enlarge photo: Cowrie shells and beads">
+        <img src="assets/images/gallery/cowrie-headdress.jpg" alt="A woman looks up to the sky wearing a headdress and bracelet made of cowrie shells and beads" loading="lazy" onerror="this.remove()">
+      </figure>
+      <div class="band__caption"><p class="eyebrow">Adornment</p><p class="band__text">Shells, beads and sky</p></div>
+    </section>
+
     <!-- GALLERY (filter + lightbox) -->
     <section class="section section--dark" id="gallery">
       <div class="wrap">
@@ -241,25 +315,20 @@
           <button class="chip" data-filter="offering" aria-pressed="false">Offerings</button>
           <button class="chip" data-filter="adornment" aria-pressed="false">Adornment</button>
           <button class="chip" data-filter="community" aria-pressed="false">Community</button>
-          <button class="chip" data-filter="edit" aria-pressed="false">Behind the scenes</button>
         </div>
 
         <div class="gallery" id="gallery-grid">
           <!-- Add more photos here: copy a figure line, change the file name, alt text, caption and data-tags -->
-          <figure class="media gallery__item gallery__item--wide" data-tags="water offering" data-label="Offering day at the sea" tabindex="0" role="button" aria-label="Enlarge photo: Offering day at the sea"><img src="assets/images/gallery/rio-vermelho-offering-sea.jpg" alt="Boats and a crowd on the rocks at the shore, with offerings floating in the water" loading="lazy" onerror="this.remove()"></figure>
-          <figure class="media gallery__item" data-tags="community" data-label="An elder and a young initiate" tabindex="0" role="button" aria-label="Enlarge photo: An elder and a young initiate"><img src="assets/images/gallery/elder-and-child.jpg" alt="An elder rests a hand on the shoulder of a young initiate dressed in white" loading="lazy" onerror="this.remove()"></figure>
-          <figure class="media gallery__item gallery__item--wide" data-tags="adornment" data-label="Cowrie shells and beads" tabindex="0" role="button" aria-label="Enlarge photo: Cowrie shells and beads"><img src="assets/images/gallery/cowrie-headdress.jpg" alt="A woman looks up to the sky wearing a headdress and bracelet made of cowrie shells and beads" loading="lazy" onerror="this.remove()"></figure>
-          <figure class="media gallery__item gallery__item--wide" data-tags="water offering" data-label="A yellow rose for the sea" tabindex="0" role="button" aria-label="Enlarge photo: A yellow rose for the sea"><img src="assets/images/gallery/white-dress-yellow-rose.jpg" alt="A woman in a white dress stands in breaking waves holding a yellow rose" loading="lazy" onerror="this.remove()"></figure>
-          <figure class="media gallery__item gallery__item--tall" data-tags="adornment" data-label="A crowned orixá in ceremony" tabindex="0" role="button" aria-label="Enlarge photo: A crowned orixá in ceremony"><img src="assets/images/gallery/orixa-crowned.jpg" alt="A crowned figure with a beaded face veil holds a carved ritual object" loading="lazy" onerror="this.remove()"></figure>
-          <figure class="media gallery__item" data-tags="offering" data-label="Flowers for the offering" tabindex="0" role="button" aria-label="Enlarge photo: Flowers for the offering"><img src="assets/images/gallery/flower-basket.jpg" alt="A yellow basket of lilies and roses carried on a head against a blue sky" loading="lazy" onerror="this.remove()"></figure>
-          <figure class="media gallery__item gallery__item--wide" data-tags="water" data-label="Touching the water" tabindex="0" role="button" aria-label="Enlarge photo: Touching the water"><img src="assets/images/gallery/hand-in-water.jpg" alt="A hand touches shallow water, beside a white skirt and layers of beaded necklaces" loading="lazy" onerror="this.remove()"></figure>
-          <figure class="media gallery__item" data-tags="adornment" data-label="Raffia and beads" tabindex="0" role="button" aria-label="Enlarge photo: Raffia and beads"><img src="assets/images/gallery/raffia-and-beads.jpg" alt="A hand grips a raffia costume, with pearl, silver and blue and green bead bracelets" loading="lazy" onerror="this.remove()"></figure>
-          <figure class="media gallery__item gallery__item--wide" data-tags="community" data-label="A blessing" tabindex="0" role="button" aria-label="Enlarge photo: A blessing"><img src="assets/images/gallery/blessing-black-and-white.jpg" alt="Black and white photo of a leader placing hands on the head of a follower in a blessing" loading="lazy" onerror="this.remove()"></figure>
-          <figure class="media gallery__item gallery__item--wide" data-tags="community" data-label="Gathering leaves" tabindex="0" role="button" aria-label="Enlarge photo: Gathering leaves"><img src="assets/images/gallery/forest-leaves.jpg" alt="A religious leader reaches for leaves in the forest, wearing green beads and a white lace blouse" loading="lazy" onerror="this.remove()"></figure>
-          <figure class="media gallery__item gallery__item--wide" data-tags="community" data-label="A walk on the island" tabindex="0" role="button" aria-label="Enlarge photo: A walk on the island"><img src="assets/images/gallery/island-street.jpg" alt="Two people walk along a sandy street lined with palm trees" loading="lazy" onerror="this.remove()"></figure>
-          <figure class="media gallery__item" data-tags="community adornment" data-label="Inside the terreiro" tabindex="0" role="button" aria-label="Enlarge photo: Inside the terreiro"><img src="assets/images/gallery/ceremony-offerings.jpg" alt="A ceremony inside a terreiro, with a figure in raffia and clay bowls of food" loading="lazy" onerror="this.remove()"></figure>
-          <figure class="media gallery__item gallery__item--wide" data-tags="edit" data-label="The rough cut in the edit" tabindex="0" role="button" aria-label="Enlarge photo: The rough cut in the edit"><img src="assets/images/gallery/edit-timeline.jpg" alt="The Premiere Pro timeline of the final rough cut, with a frame of a person washing in the sea" loading="lazy" onerror="this.remove()"></figure>
-          <figure class="media gallery__item gallery__item--wide" data-tags="edit" data-label="Title card, São Paulo" tabindex="0" role="button" aria-label="Enlarge photo: Title card, São Paulo"><img src="assets/images/gallery/edit-sao-paulo-title-card.jpg" alt="The São Paulo title card over a hillside of houses, shown on a monitor in the edit suite" loading="lazy" onerror="this.remove()"></figure>
+          <figure data-lightbox class="media gallery__item gallery__item--wide" data-tags="water offering" data-label="Offering day at the sea" tabindex="0" role="button" aria-label="Enlarge photo: Offering day at the sea"><img src="assets/images/gallery/rio-vermelho-offering-sea.jpg" alt="Boats and a crowd on the rocks at the shore, with offerings floating in the water" loading="lazy" onerror="this.remove()"></figure>
+          <figure data-lightbox class="media gallery__item gallery__item--wide" data-tags="community" data-label="An elder and a young initiate" tabindex="0" role="button" aria-label="Enlarge photo: An elder and a young initiate"><img src="assets/images/gallery/elder-and-child.jpg" alt="An elder rests a hand on the shoulder of a young initiate dressed in white" loading="lazy" onerror="this.remove()"></figure>
+          <figure data-lightbox class="media gallery__item gallery__item--wide" data-tags="water offering" data-label="A yellow rose for the sea" tabindex="0" role="button" aria-label="Enlarge photo: A yellow rose for the sea"><img src="assets/images/gallery/white-dress-yellow-rose.jpg" alt="A woman in a white dress stands in breaking waves holding a yellow rose" loading="lazy" onerror="this.remove()"></figure>
+          <figure data-lightbox class="media gallery__item gallery__item--tall" data-tags="adornment" data-label="A crowned orixá in ceremony" tabindex="0" role="button" aria-label="Enlarge photo: A crowned orixá in ceremony"><img src="assets/images/gallery/orixa-crowned.jpg" alt="A crowned figure with a beaded face veil holds a carved ritual object" loading="lazy" onerror="this.remove()"></figure>
+          <figure data-lightbox class="media gallery__item gallery__item--tall" data-tags="adornment" data-label="Raffia and beads" tabindex="0" role="button" aria-label="Enlarge photo: Raffia and beads"><img src="assets/images/gallery/raffia-and-beads.jpg" alt="A hand grips a raffia costume, with pearl, silver and blue and green bead bracelets" loading="lazy" onerror="this.remove()"></figure>
+          <figure data-lightbox class="media gallery__item gallery__item--wide" data-tags="water" data-label="Touching the water" tabindex="0" role="button" aria-label="Enlarge photo: Touching the water"><img src="assets/images/gallery/hand-in-water.jpg" alt="A hand touches shallow water, beside a white skirt and layers of beaded necklaces" loading="lazy" onerror="this.remove()"></figure>
+          <figure data-lightbox class="media gallery__item gallery__item--wide" data-tags="community" data-label="A blessing" tabindex="0" role="button" aria-label="Enlarge photo: A blessing"><img src="assets/images/gallery/blessing-black-and-white.jpg" alt="Black and white photo of a leader placing hands on the head of a follower in a blessing" loading="lazy" onerror="this.remove()"></figure>
+          <figure data-lightbox class="media gallery__item gallery__item--wide" data-tags="community" data-label="Gathering leaves" tabindex="0" role="button" aria-label="Enlarge photo: Gathering leaves"><img src="assets/images/gallery/forest-leaves.jpg" alt="A religious leader reaches for leaves in the forest, wearing green beads and a white lace blouse" loading="lazy" onerror="this.remove()"></figure>
+          <figure data-lightbox class="media gallery__item gallery__item--wide" data-tags="community" data-label="A walk on the island" tabindex="0" role="button" aria-label="Enlarge photo: A walk on the island"><img src="assets/images/gallery/island-street.jpg" alt="Two people walk along a sandy street lined with palm trees" loading="lazy" onerror="this.remove()"></figure>
+          <figure data-lightbox class="media gallery__item gallery__item--wide" data-tags="community adornment" data-label="Inside the terreiro" tabindex="0" role="button" aria-label="Enlarge photo: Inside the terreiro"><img src="assets/images/gallery/ceremony-offerings.jpg" alt="A ceremony inside a terreiro, with a figure in raffia and clay bowls of food" loading="lazy" onerror="this.remove()"></figure>
         </div>
       </div>
     </section>
@@ -269,6 +338,20 @@
       <div class="wrap">
         <p class="eyebrow">Behind the scenes</p>
         <h2 class="center">Moments from the making</h2>
+        <div class="making">
+          <figure class="making__item">
+            <div class="media media--wide" data-label="The rough cut" data-lightbox tabindex="0" role="button" aria-label="Enlarge photo: The final rough cut in the Premiere Pro timeline">
+              <img src="assets/images/gallery/edit-timeline.jpg" alt="The Premiere Pro timeline of the final rough cut, with a frame of a person washing in the sea" loading="lazy" onerror="this.remove()">
+            </div>
+            <figcaption>The final rough cut in the timeline.</figcaption>
+          </figure>
+          <figure class="making__item">
+            <div class="media media--wide" data-label="Title card" data-lightbox tabindex="0" role="button" aria-label="Enlarge photo: The São Paulo title card in the edit suite">
+              <img src="assets/images/gallery/edit-sao-paulo-title-card.jpg" alt="The São Paulo title card over a hillside of houses, shown on a monitor in the edit suite" loading="lazy" onerror="this.remove()">
+            </div>
+            <figcaption>The São Paulo title card, on the edit suite monitor.</figcaption>
+          </figure>
+        </div>
         <div class="clips">
           <!-- To add a clip: set data-video to a YouTube or Vimeo embed link, or a local file like assets/video/clip-1.mp4 -->
           <button class="clip" data-video="" data-title="Clip 1">
@@ -410,7 +493,10 @@
     <div class="modal__backdrop" data-close></div>
     <div class="modal__box modal__box--image">
       <button class="modal__close" data-close aria-label="Close">&times;</button>
+      <button class="lb__nav lb__prev" id="lbPrev" aria-label="Previous photo">&#8249;</button>
       <img id="lightboxImg" src="" alt="">
+      <button class="lb__nav lb__next" id="lbNext" aria-label="Next photo">&#8250;</button>
+      <p class="lb__caption" id="lightboxCaption" aria-live="polite"></p>
     </div>
   </div>
 

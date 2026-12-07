@@ -2,6 +2,15 @@
 
 Newest entries at the top. Dates use the Pacific time zone.
 
+## v2.3 (interactive pass)
+- Hero photo removed so a video can take its place. Add assets/video/hero.mp4 and it plays automatically.
+- New "Roots in time" section: five clickable eras with archive images (arrow keys work).
+- Two full-width photo bands with gentle parallax (offering basket, cowrie headdress).
+- Lightbox now has previous and next arrows, captions and arrow-key navigation, and works on every photo.
+- Film section now shows an early photograph of filhas de santo.
+- Edit-suite photos moved to "Behind the scenes".
+- Gallery rebuilt with larger tiles. Images are larger across the site.
+
 ## v2.2 (first photo batch)
 - Added 19 photos: hero poster, home slots, a 14-image filterable gallery, and a "history in images" archive on the Learn page.
 - Roles for Miguel Rosas and Júnior Silva added from the edit graphics.

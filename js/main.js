@@ -258,19 +258,93 @@ $$("[data-open-trailer]").forEach(btn =>
 $$(".clip").forEach(btn =>
   btn.addEventListener("click", () => openVideo(btn.dataset.video, btn.dataset.title)));
 
-$$(".gallery__item").forEach(item => {
-  function openPhoto() {
-    const img = $("img", item);
-    if (!img) return;
-    lightboxImg.src = img.src;
-    lightboxImg.alt = img.alt;
-    openModal(lightbox);
-  }
-  item.addEventListener("click", openPhoto);
+/* ---------- Lightbox with previous/next (any element with data-lightbox) ---------- */
+const lbPrev = $("#lbPrev");
+const lbNext = $("#lbNext");
+const lbCaption = $("#lightboxCaption");
+let lbList = [];
+let lbIndex = 0;
+
+function lbVisibleItems() {
+  return $$("[data-lightbox]").filter(el => el.offsetParent !== null && $("img", el));
+}
+function lbShow(i) {
+  if (!lbList.length) return;
+  lbIndex = (i + lbList.length) % lbList.length;
+  const item = lbList[lbIndex];
+  const img = $("img", item);
+  lightboxImg.src = img.currentSrc || img.src;
+  lightboxImg.alt = img.alt;
+  const text = item.dataset.label || img.alt;
+  lbCaption.textContent = lbList.length > 1 ? text + "  (" + (lbIndex + 1) + " of " + lbList.length + ")" : text;
+  [lbPrev, lbNext].forEach(b => { if (b) b.style.display = lbList.length > 1 ? "" : "none"; });
+}
+function lbOpen(item) {
+  if (!lightbox || !$("img", item)) return;
+  lbList = lbVisibleItems();
+  lbIndex = Math.max(0, lbList.indexOf(item));
+  lbShow(lbIndex);
+  openModal(lightbox);
+}
+$$("[data-lightbox]").forEach(item => {
+  item.addEventListener("click", () => lbOpen(item));
   item.addEventListener("keydown", e => {
-    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openPhoto(); }
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); lbOpen(item); }
   });
 });
+if (lbPrev) lbPrev.addEventListener("click", () => lbShow(lbIndex - 1));
+if (lbNext) lbNext.addEventListener("click", () => lbShow(lbIndex + 1));
+document.addEventListener("keydown", e => {
+  if (!lightbox || !lightbox.classList.contains("is-open")) return;
+  if (e.key === "ArrowLeft") lbShow(lbIndex - 1);
+  if (e.key === "ArrowRight") lbShow(lbIndex + 1);
+});
+
+/* ---------- Roots in time (era tabs with arrow keys) ---------- */
+const eraTabs = $$(".era");
+const eraPanels = $$(".era-panel");
+function selectEra(tab, focus) {
+  eraTabs.forEach(t => {
+    const on = t === tab;
+    t.classList.toggle("is-active", on);
+    t.setAttribute("aria-selected", on);
+    t.tabIndex = on ? 0 : -1;
+  });
+  eraPanels.forEach(p => p.classList.toggle("is-active", p.id === tab.getAttribute("aria-controls")));
+  const track = $(".era-track");
+  if (track) track.style.setProperty("--progress", (eraTabs.indexOf(tab) + 1) / eraTabs.length);
+  if (focus) tab.focus();
+}
+eraTabs.forEach((tab, i) => {
+  tab.addEventListener("click", () => selectEra(tab, false));
+  tab.addEventListener("keydown", e => {
+    let next = null;
+    if (e.key === "ArrowRight") next = eraTabs[(i + 1) % eraTabs.length];
+    if (e.key === "ArrowLeft") next = eraTabs[(i - 1 + eraTabs.length) % eraTabs.length];
+    if (e.key === "Home") next = eraTabs[0];
+    if (e.key === "End") next = eraTabs[eraTabs.length - 1];
+    if (next) { e.preventDefault(); selectEra(next, true); }
+  });
+});
+if (eraTabs.length) selectEra(eraTabs[0], false);
+
+/* ---------- Photo bands: gentle parallax ---------- */
+const bands = $$("[data-band]");
+if (bands.length && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const moveBands = () => {
+    bands.forEach(b => {
+      const r = b.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > window.innerHeight) return;
+      const img = $("img", b);
+      if (!img) return;
+      const shift = ((r.top + r.height / 2) - window.innerHeight / 2) * -0.12;
+      img.style.transform = "translateY(" + shift.toFixed(1) + "px) scale(1.18)";
+    });
+  };
+  window.addEventListener("scroll", moveBands, { passive: true });
+  window.addEventListener("resize", moveBands);
+  moveBands();
+}
 
 $$("[data-close]").forEach(el => el.addEventListener("click", closeModals));
 document.addEventListener("keydown", e => { if (e.key === "Escape") closeModals(); });

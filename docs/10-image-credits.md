@@ -4,11 +4,11 @@ Status key: **own** = filmmaker's footage or photo, **stock** = Adobe Stock (lic
 
 | File | Used on | Source | To confirm |
 |---|---|---|---|
-| assets/images/hero-poster.jpg, gallery/cowrie-headdress.jpg | Home hero, gallery | stock (AdobeStock_2187624180) | Adobe license |
+| gallery/cowrie-headdress.jpg (hero-poster.jpg is an unused copy) | Photo band 2 | stock (AdobeStock_2187624180) | Adobe license |
 | gallery/rio-vermelho-offering-sea.jpg | Gallery | stock (AdobeStock_586359411) | Adobe license, place name |
 | gallery/elder-and-child.jpg | Gallery | stock (AdobeStock_544737704) | Adobe license |
 | gallery/white-dress-yellow-rose.jpg | Gallery | stock (AdobeStock_736639237) | Adobe license |
-| gallery/flower-basket.jpg | Gallery | stock (AdobeStock_483777349) | Adobe license |
+| gallery/flower-basket.jpg | Photo band 1 | stock (AdobeStock_483777349) | Adobe license |
 | gallery/hand-in-water.jpg | Gallery | stock (AdobeStock_1507705740) | Adobe license |
 | gallery/raffia-and-beads.jpg | Gallery | stock (AdobeStock_941565987) | Adobe license |
 | gallery/orixa-crowned.jpg | Gallery | archive (Wikimedia, "Cantinga de Candomblé Xirê") | photographer and license |
@@ -25,6 +25,7 @@ Status key: **own** = filmmaker's footage or photo, **stock** = Adobe Stock (lic
 | archive/old-photo-two-figures.jpg | not shown | archive (194 x 259 px) | too small; send a larger copy |
 
 ## Notes
+- Facts in the "Roots in time" section (1500, 1888, 1976 decree) are from public sources; see docs/11-roots-timeline-sources.md.
 - The gallery is titled "Faith, water and memory", not "Frames from the film", because most photos are not film frames.
 - The edit-suite crop removes the monitor label with network details.
 - Web copies are resized to 1800 px on the long side. Originals stay with the filmmaker.
