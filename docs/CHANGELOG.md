@@ -2,6 +2,11 @@
 
 Newest entries at the top. Dates use the Pacific time zone.
 
+## v2.2 (first photo batch)
+- Added 19 photos: hero poster, home slots, a 14-image filterable gallery, and a "history in images" archive on the Learn page.
+- Roles for Miguel Rosas and Júnior Silva added from the edit graphics.
+- Edit-suite screenshots cropped and added as behind-the-scenes images. Image inventory in docs/10.
+
 ## v2.1 (assignment pass)
 - Added favicon set and a 404 page.
 - Accessibility upgrades: skip link, focus styles, contrast fixes, video pause button, keyboard tabs and gallery, modal focus handling, aria-controls. axe-core reports 0 violations.
