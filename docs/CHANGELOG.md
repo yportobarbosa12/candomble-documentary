@@ -91,6 +91,9 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
 
+## v2.19 (two more behind-the-scenes photos)
+- Added the camera screen shot and the interview setup shot (IMG_6692, IMG_6700) after the water's edge photo. Behind the scenes now has 10 photos.
+
 ## v2.18 (poster photo)
 - Photo of the director next to the film poster added to Behind the scenes as the second photo (from the DNG original, brightened slightly because the room was dark).
 
