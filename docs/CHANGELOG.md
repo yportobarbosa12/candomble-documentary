@@ -91,6 +91,9 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
 
+## v2.15 (first screening)
+- Screenings section now opens with the first screening at Northwestern University, Illinois, with a phone video filmed from the audience (portrait, 720 x 1280, about 6 MB, with sound, loads only when played) and a poster frame.
+
 ## v2.14 (behind the scenes)
 - Five phone photos added to Behind the scenes: interview setup in the garden, filming at the water's edge, and three market shots (beads and raffia, cowries and saints, street stall).
 - Video clip placeholders removed from this section, since no videos will be shown there.
