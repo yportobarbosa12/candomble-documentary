@@ -91,6 +91,10 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
 
+## v2.28 (second photo band and gallery)
+- The full-width band before Adornment now shows the palms and sea photo (IMG_4214_editada). Its caption changed from "Shells, beads and sky" to "Sea, palms and sky", since the new photo has no shells. The Cowrie shells card no longer says "as in the photo above".
+- The cowrie headdress photo that was in the band moved to the Gallery (Adornment filter).
+
 ## v2.27 (Deep roots in Bahia)
 - Beach walk photo (IMG_4196_editada) now illustrates "Deep roots in Bahia" on the Learn page. It replaces the earlier street photo there, which keeps its place in the Gallery if it was used.
 
