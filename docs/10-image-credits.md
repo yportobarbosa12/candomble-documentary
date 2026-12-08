@@ -56,3 +56,5 @@ Rule from the filmmaker: a photo is used in one section only (the Gallery is the
 | bts-market-street.jpg | Behind the scenes | phone photo by Yasmin Barbosa (IMG_7172); São Joaquim market, Salvador |
 | bts-market-beads.jpg | Behind the scenes | phone photo by Yasmin Barbosa (IMG_7169); São Joaquim market, Salvador |
 | bts-market-shelves.jpg | Behind the scenes | phone photo by Yasmin Barbosa (IMG_7171); São Joaquim market, Salvador |
+
+Note: the filmmaker holds signed release forms from the people who appear in the film and in the behind-the-scenes photos. Keep that document with the project files.
