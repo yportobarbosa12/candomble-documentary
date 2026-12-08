@@ -91,6 +91,9 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
 
+## v2.25 (Salvador photo)
+- New photo of the Salvador coast (IMG_4199_editada) replaces the earlier street photo in the Salvador, Bahia tab of Two terreiros. The earlier photo was not confirmed to be from the terreiro, so it was taken out.
+
 ## v2.24 (búzios frame)
 - Film frame of the búzios board (cowries, die, beads, candle) now illustrates theme 02, Búzios. It comes from a screenshot of the film, so I cropped out the black bars, the player controls and the subtitle. The earlier candle photo (buzios-candle.jpg) is no longer used on the page and stays in the gallery folder.
 
