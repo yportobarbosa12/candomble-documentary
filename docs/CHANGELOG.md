@@ -91,6 +91,9 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
 
+## v2.27 (Deep roots in Bahia)
+- Beach walk photo (IMG_4196_editada) now illustrates "Deep roots in Bahia" on the Learn page. It replaces the earlier street photo there, which keeps its place in the Gallery if it was used.
+
 ## v2.26 (São Paulo photo, temporary)
 - Hillside photo added to the São Paulo tab of Two terreiros. It is a watermarked Adobe Stock preview (1000 x 660), so it works as a placeholder only. It needs a license or a replacement before the site is made public.
 

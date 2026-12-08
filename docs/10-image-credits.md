@@ -67,3 +67,4 @@ Note: the filmmaker holds signed release forms from the people who appear in the
 | buzios-board.jpg | Home (theme 02, Búzios) | frame from the film (screenshot, black bars, player controls and subtitle cropped out); replaces buzios-candle.jpg, which is now unused |
 | salvador-coast.jpg | Home (Two terreiros, Salvador tab) | photo by Yasmin Barbosa (IMG_4199_editada); replaces bahia-terreiro.jpg, now unused |
 | sao-paulo-hillside.jpg | Home (Two terreiros, São Paulo tab) | Adobe Stock preview (file 1000_F_353670450_...), watermarked. NOT LICENSED. Buy the license or replace with the filmmaker's own footage or a free-license photo before public use |
+| bahia-beach-walk.jpg | Learn (basics, Deep roots in Bahia) | photo by Yasmin Barbosa (IMG_4196_editada); people seen from behind, release forms held |

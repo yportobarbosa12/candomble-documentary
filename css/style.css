@@ -840,3 +840,4 @@ img[src$="miguel-rosas.jpg"] { object-position: 52% 50%; }
 .theme__img--wide { aspect-ratio: 16 / 10; }
 .theme__img--wide img { object-position: 50% 40%; }
 .theme__img--buzios img { object-position: 30% 50%; }
+.learn__img--card img[src$="bahia-beach-walk.jpg"] { object-position: 55% 45%; }
