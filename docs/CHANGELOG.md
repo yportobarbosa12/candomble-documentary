@@ -61,4 +61,7 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.4 (poster)
 - Added assets/images/poster.jpg (1600 px wide, resized from the 4961x7016 original). Shown in the film section and the toolkit.
 - Restored the "Download the poster" button in toolkit.html.
-- Alt text now describes the poster as it reads. NOTE: the poster says "Roots of Faith" and "A film by Yasmin Dianni", while the rest of the site still says "Roots of Fate" and "Yasmin Barbosa". Pending a decision.
+- Alt text now describes the poster as it reads. Title standardized to "Roots of Faith" across the site. Director credit stays "Yasmin Barbosa"; the poster image still reads "Yasmin Dianni".
+
+## v2.5 (title)
+- Renamed "Roots of Fate" to "Roots of Faith" in every page, script, stylesheet header, favicon label, docs and the analytics campaign name (now roots-of-faith-launch). Repo and folder names unchanged.

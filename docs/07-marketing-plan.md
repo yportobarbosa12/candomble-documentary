@@ -1,4 +1,4 @@
-# 07. Marketing plan for the Candomblé, Roots of Fate website
+# 07. Marketing plan for the Candomblé, Roots of Faith website
 
 This plan adapts the communication plan from the thesis plan (the Lake Tahoe documentary *Winter on the Water*) to the Candomblé documentary, so the website works as a real promotion tool and as practice for the thesis. Items marked "idea" are strategic proposals to present, and do not have to be carried out.
 

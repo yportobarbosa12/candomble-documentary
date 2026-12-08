@@ -1,6 +1,6 @@
 # Project documentation
 
-This folder records every step of building the website for *Candomblé, Roots of Fate*, so the process can be repeated for the Lake Tahoe thesis documentary.
+This folder records every step of building the website for *Candomblé, Roots of Faith*, so the process can be repeated for the Lake Tahoe thesis documentary.
 
 | File | What it covers |
 |---|---|

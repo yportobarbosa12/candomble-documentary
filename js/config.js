@@ -28,5 +28,5 @@ window.SITE_CONFIG = {
   FORM_ENDPOINT: "",
 
   // Name used in tracked links (UTM campaign)
-  CAMPAIGN: "roots-of-fate-launch"
+  CAMPAIGN: "roots-of-faith-launch"
 };

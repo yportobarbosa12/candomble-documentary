@@ -1,5 +1,5 @@
 /* ==========================================================
-   Candomblé, Roots of Fate - interactions
+   Candomblé, Roots of Faith - interactions
    Plain JavaScript, no libraries. Settings live in js/config.js
    Every block checks that its elements exist, so this file works
    on every page of the site.
@@ -426,7 +426,7 @@ function handleForm(form, noteEl, opts) {
 handleForm($("#contactForm"), $("#formNote"), {
   event: "contact_message",
   success: "Thank you. Your message was sent.",
-  subject: f => "Candomblé, Roots of Fate: message from " + f.name
+  subject: f => "Candomblé, Roots of Faith: message from " + f.name
 });
 handleForm($("#requestForm"), $("#requestNote"), {
   event: "educator_request",

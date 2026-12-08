@@ -1,4 +1,4 @@
-# Candomblé, Roots of Fate
+# Candomblé, Roots of Faith
 
 Documentary website built with plain HTML, CSS and JavaScript. It is hosted with GitHub Pages.
 

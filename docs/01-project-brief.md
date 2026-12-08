@@ -6,7 +6,7 @@ Build a complete documentary website with code (HTML, CSS and JavaScript) for th
 
 ## The film
 
-- **Title:** Candomblé, Roots of Fate
+- **Title:** Candomblé, Roots of Faith
 - **Tagline (written for the site):** Two terreiros. One faith. Roots that refuse to be erased.
 - **Runtime:** 14 minutes
 - **Year filmed:** 2024
