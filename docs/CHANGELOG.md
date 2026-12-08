@@ -72,3 +72,6 @@ Marketing and education pages adapted from the Website and Communication Plan se
 - Terreiros: São Paulo editing photo replaced by a placeholder. Gallery: forest-leaves removed from index (kept on learn for Oxóssi). Behind the scenes: whole photos (.photo-full). Director statement: quotation mark instead of vertical line.
 - learn.html: photo cards, nations, roles, 8 orixá cards with syncretism note, ceremony, archive with lightbox, extended glossary, stats, references.
 - educators.html: brown notice replaced by dark "Private links only" card.
+
+## v2.7 (7 Dec) Hero video
+- Added assets/video/hero.mp4 from Video_editado_sem_tela.mp4 (audio removed, 1280 wide, 30 fps, H.264, about 9 MB, 53 s loop). New hero-poster.jpg taken from the video.

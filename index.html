@@ -44,8 +44,8 @@
 
     <!-- HERO -->
     <section class="hero" id="hero">
-      <!-- Hero video: put a short, silent loop at assets/video/hero.mp4 (optional still: add poster="assets/images/hero-poster.jpg" to the video tag) -->
-      <video class="hero__video" id="heroVideo" autoplay muted loop playsinline aria-hidden="true" tabindex="-1">
+      <!-- Hero video: assets/video/hero.mp4 (silent, compressed to about 9 MB), poster is a frame from it -->
+      <video class="hero__video" id="heroVideo" poster="assets/images/hero-poster.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1">
         <source src="assets/video/hero.mp4" type="video/mp4">
       </video>
       <div class="hero__overlay"></div>
