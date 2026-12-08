@@ -64,3 +64,4 @@ Note: the filmmaker holds signed release forms from the people who appear in the
 | bts-camera-screen.jpg, bts-interview-setup.jpg | Behind the scenes | phone photos by Yasmin Barbosa (IMG_6692, IMG_6700); release forms held |
 | behind-editing.mp4, behind-editing-poster.jpg | Behind the scenes | phone video by Yasmin Barbosa (IMG_0848) of the edit suite; footage on screen is from the film |
 | intolerance-candle-ritual.jpg | Home (theme 04, Intolerance) | file name suggests it came from a web article on religious intolerance (intolerancia-religiosa-umbanda-candomble-racismo-15.webp); photographer, publication and license UNKNOWN. Confirm, or replace with a film frame or a licensed photo before public use |
+| buzios-board.jpg | Home (theme 02, Búzios) | frame from the film (screenshot, black bars, player controls and subtitle cropped out); replaces buzios-candle.jpg, which is now unused |
