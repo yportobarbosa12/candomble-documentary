@@ -59,3 +59,4 @@ Rule from the filmmaker: a photo is used in one section only (the Gallery is the
 
 Note: the filmmaker holds signed release forms from the people who appear in the film and in the behind-the-scenes photos. Keep that document with the project files.
 | screening-northwestern.mp4, screening-northwestern-poster.jpg | Home (Screenings) | phone video by Yasmin Barbosa (IMG_2107), first screening at Northwestern University; audience members are seen only from behind and in the dark |
+| director.jpg | Home (Director's statement), team.html | studio portrait of Yasmin Barbosa (file PHOTO-2026-10-28); photographer and permission to confirm |

@@ -91,6 +91,9 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
 
+## v2.16 (director photo)
+- Director portrait added (assets/images/director.jpg), cropped to a 4:5 portrait around the face. Used in the Director's statement on the home page and on the Team page.
+
 ## v2.15 (first screening)
 - Screenings section now opens with the first screening at Northwestern University, Illinois, with a phone video filmed from the audience (portrait, 720 x 1280, about 6 MB, with sound, loads only when played) and a poster frame.
 
