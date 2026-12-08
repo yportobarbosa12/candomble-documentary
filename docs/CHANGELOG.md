@@ -91,6 +91,9 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
 
+## v2.21 (behind the scenes alignment)
+- All 11 items in Moments from the making (10 photos and 1 video) now share one tile size (3:4), four per row, with the last row centered. Tiles show the main subject of each photo; the full photo opens in the enlarge view. Two columns on tablets, one on phones.
+
 ## v2.20 (edit suite video)
 - Phone video of the edit suite timeline added to Behind the scenes, next to the edit photos (portrait, 720 x 1280, about 31 seconds, with sound, loads only when played). This is the only video in the section; the empty clip placeholders stay removed.
 
