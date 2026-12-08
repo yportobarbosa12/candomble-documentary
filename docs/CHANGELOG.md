@@ -65,3 +65,10 @@ Marketing and education pages adapted from the Website and Communication Plan se
 
 ## v2.5 (title)
 - Renamed "Roots of Fate" to "Roots of Faith" in every page, script, stylesheet header, favicon label, docs and the analytics campaign name (now roots-of-faith-launch). Repo and folder names unchanged.
+
+## v2.6 (7 Dec) Content pass
+- Hero: removed eyebrow and tagline. The Film: poster first and fully visible, longer plain text, archive photo and man-from-behind photo removed.
+- Roots in Time: 7 chapters with simple text, "Did you know?" notes and APA citations. Four ways into the story expanded (dance and incorporation, búzios, community, intolerance). New Offerings and Adornment explainer sections. References list on index and learn.
+- Terreiros: São Paulo editing photo replaced by a placeholder. Gallery: forest-leaves removed from index (kept on learn for Oxóssi). Behind the scenes: whole photos (.photo-full). Director statement: quotation mark instead of vertical line.
+- learn.html: photo cards, nations, roles, 8 orixá cards with syncretism note, ceremony, archive with lightbox, extended glossary, stats, references.
+- educators.html: brown notice replaced by dark "Private links only" card.
