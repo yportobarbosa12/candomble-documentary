@@ -29,3 +29,4 @@ Status key: **own** = filmmaker's footage or photo, **stock** = Adobe Stock (lic
 - The gallery is titled "Faith, water and memory", not "Frames from the film", because most photos are not film frames.
 - The edit-suite crop removes the monitor label with network details.
 - Web copies are resized to 1800 px on the long side. Originals stay with the filmmaker.
+| poster.jpg | Original design by Yasmin, photo from the film, Northwestern Qatar logo on the poster (confirm permission to use the logo publicly) |

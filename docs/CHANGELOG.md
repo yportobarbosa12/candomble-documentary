@@ -57,3 +57,8 @@ Marketing and education pages adapted from the Website and Communication Plan se
 - Reviewed three inspiration sites: The Biggest Little Farm, The Social Dilemma, One Billion Acres
 - Collected the film information: title, synopsis, runtime, year, locations, people, colors
 - Wrote the tagline "Two terreiros. One faith. Roots that refuse to be erased."
+
+## v2.4 (poster)
+- Added assets/images/poster.jpg (1600 px wide, resized from the 4961x7016 original). Shown in the film section and the toolkit.
+- Restored the "Download the poster" button in toolkit.html.
+- Alt text now describes the poster as it reads. NOTE: the poster says "Roots of Faith" and "A film by Yasmin Dianni", while the rest of the site still says "Roots of Fate" and "Yasmin Barbosa". Pending a decision.
