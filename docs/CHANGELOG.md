@@ -90,3 +90,6 @@ Marketing and education pages adapted from the Website and Communication Plan se
 
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
+
+## v2.13 (7 Dec)
+- miguel-rosas.jpg added (film frame of a person in white lace seen from behind in the forest, arms open). Used on the home page and team.html.

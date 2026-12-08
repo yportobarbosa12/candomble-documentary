@@ -50,3 +50,4 @@ Status key: **own** = filmmaker's footage or photo, **stock** = Adobe Stock (lic
 Rule from the filmmaker: a photo is used in one section only (the Gallery is the only place that repeats photos).
 | junior.jpg | Home (people), team.html | sent by the filmmaker (IMG_6756); photographer and permission to confirm |
 | community.jpg | Home (people), team.html | frame from the film (screenshot, player bar cropped out) |
+| miguel-rosas.jpg | Home (people), team.html | frame from the film (screenshot) |

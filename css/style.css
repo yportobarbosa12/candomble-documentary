@@ -805,3 +805,4 @@ main:focus { outline: none; }
 
 /* v2.12 community photo is wide: keep the people in the portrait crop */
 img[src$="community.jpg"] { object-position: 52% 50%; }
+img[src$="miguel-rosas.jpg"] { object-position: 52% 50%; }
