@@ -91,6 +91,9 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
 
+## v2.32 (Palms and sea photo shown whole)
+- The Bahia photo band ("Sea, palms and sky") no longer crops and zooms the photo. It now shows the whole picture with the beach, in the 3:2 shape of the original, and the scroll zoom is off for this band. Replaced the file with the full-resolution original (2576 x 1717) instead of the earlier 2000 px copy, for sharper detail.
+
 ## v2.31 (two beach photos in the Gallery)
 - Added two photos of the Bahia shore to the Gallery, filed under Water: "The shore in Bahia" (waves on the sand, palms, Salvador skyline) and "Boats across the bay". They sit as a full row just before the cowrie headdress photo, which stays centered. Both were resized to 1800 px wide.
 

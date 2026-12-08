@@ -842,3 +842,8 @@ img[src$="miguel-rosas.jpg"] { object-position: 52% 50%; }
 .theme__img--buzios img { object-position: 30% 50%; }
 .learn__img--card img[src$="bahia-beach-walk.jpg"] { object-position: 55% 45%; }
 @media (min-width: 561px) { #gallery-grid[data-filter="all"] .gallery__item--center { grid-column: 2 / span 2; } }
+
+/* v2.32: Palms and sea band shows the whole photo, no zoom */
+.band--full { height: min(66.67vw, 92vh); }
+.band--full .band__media img { object-fit: contain; transform: none !important; will-change: auto; }
+@media (max-width: 700px) { .band--full { height: 66.67vw; } }

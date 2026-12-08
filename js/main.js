@@ -331,7 +331,7 @@ eraTabs.forEach((tab, i) => {
 if (eraTabs.length) selectEra(eraTabs[0], false);
 
 /* ---------- Photo bands: gentle parallax ---------- */
-const bands = $$("[data-band]");
+const bands = $$("[data-band]:not(.band--full)");
 if (bands.length && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
   const moveBands = () => {
     bands.forEach(b => {
