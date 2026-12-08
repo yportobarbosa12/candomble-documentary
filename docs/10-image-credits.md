@@ -69,3 +69,5 @@ Note: the filmmaker holds signed release forms from the people who appear in the
 | sao-paulo-hillside.jpg | Home (Two terreiros, São Paulo tab) | Adobe Stock preview (file 1000_F_353670450_...), watermarked. NOT LICENSED. Buy the license or replace with the filmmaker's own footage or a free-license photo before public use |
 | bahia-beach-walk.jpg | Learn (basics, Deep roots in Bahia) | photo by Yasmin Barbosa (IMG_4196_editada); people seen from behind, release forms held |
 | bahia-palms-sea.jpg | Home (photo band before Adornment) | photo by Yasmin Barbosa (IMG_4214_editada) |
+| bahia-beach-shore.jpg | Gallery (Water) | photo by Yasmin Barbosa (IMG_4191_editada) |
+| bahia-boats-skyline.jpg | Gallery (Water) | photo by Yasmin Barbosa (IMG_4192_editada) |

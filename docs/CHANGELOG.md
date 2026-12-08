@@ -91,6 +91,9 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
 
+## v2.31 (two beach photos in the Gallery)
+- Added two photos of the Bahia shore to the Gallery, filed under Water: "The shore in Bahia" (waves on the sand, palms, Salvador skyline) and "Boats across the bay". They sit as a full row just before the cowrie headdress photo, which stays centered. Both were resized to 1800 px wide.
+
 ## v2.30 (Learn page fix)
 - Fixed a broken spot in "What happens in a ceremony" on the Learn page: stray characters (\1\n and \n) were showing on screen and the three photos below the cards had collapsed into small thumbnails. The photos are back to full size and the three cards now fill the row.
 
