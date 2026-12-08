@@ -91,6 +91,9 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
 
+## v2.18 (poster photo)
+- Photo of the director next to the film poster added to Behind the scenes as the second photo (from the DNG original, brightened slightly because the room was dark).
+
 ## v2.17 (director bio)
 - Short biography added under "Behind the camera" on the Team page: more than five documentaries, CNN Brasil, FIFA World Cup broadcast in Qatar, Northwestern, M.A. at the Reynolds School. Based on facts she gave; she should check the wording.
 
