@@ -802,3 +802,6 @@ main:focus { outline: none; }
 .archive--one .archive__item { margin: 0; cursor: zoom-in; }
 .orixa__img--blank { min-height: 0; }
 @media (max-width: 700px) { .pair, .trio { grid-template-columns: 1fr; } }
+
+/* v2.12 community photo is wide: keep the people in the portrait crop */
+img[src$="community.jpg"] { object-position: 52% 50%; }

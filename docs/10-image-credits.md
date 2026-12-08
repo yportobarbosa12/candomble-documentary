@@ -48,4 +48,5 @@ Status key: **own** = filmmaker's footage or photo, **stock** = Adobe Stock (lic
 | gallery/archive-raffia-bw.jpg | Learn, archive | World Digital Library item 2754 (Library of Congress); confirm credit |
 
 Rule from the filmmaker: a photo is used in one section only (the Gallery is the only place that repeats photos).
-| junior.jpg, community.jpg | Home (people), team.html | sent by the filmmaker (IMG_6756, IMG_6757); photographer and permission to confirm |
+| junior.jpg | Home (people), team.html | sent by the filmmaker (IMG_6756); photographer and permission to confirm |
+| community.jpg | Home (people), team.html | frame from the film (screenshot, player bar cropped out) |

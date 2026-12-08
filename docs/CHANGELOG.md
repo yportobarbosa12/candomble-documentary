@@ -87,3 +87,6 @@ Marketing and education pages adapted from the Website and Communication Plan se
 
 ## v2.11 (7 Dec)
 - Búzios theme photo replaced by the candle frame (buzios-candle.jpg). Removed buzios-ritual-candles.jpg.
+
+## v2.12 (7 Dec)
+- community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
