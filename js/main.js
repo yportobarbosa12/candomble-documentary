@@ -177,6 +177,8 @@ $$(".chip").forEach(chip => {
       const tags = item.dataset.tags.split(" ");
       item.classList.toggle("is-hidden", filter !== "all" && !tags.includes(filter));
     });
+    const grid = document.getElementById("gallery-grid");
+    if (grid) grid.dataset.filter = filter;
   });
 });
 
