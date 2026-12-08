@@ -91,6 +91,9 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
 
+## v2.23 (intolerance photo)
+- Photo of a ritual by candlelight added to the Intolerance theme (04), replacing the placeholder. The frame is wide (16:10) for this one so the three people are not cropped apart.
+
 ## v2.22 (poster photo brightness)
 - Photo next to the film poster now uses the original photo as the phone rendered it (taken from the preview stored inside the DNG file) instead of my own conversion, which came out too dark. Same 3:4 shape, so it fits the tile whole.
 

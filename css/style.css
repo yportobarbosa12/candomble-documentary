@@ -835,3 +835,7 @@ img[src$="miguel-rosas.jpg"] { object-position: 52% 50%; }
 .making__item figcaption { font-size: .9rem; line-height: 1.4; }
 @media (max-width: 1000px) { .making { max-width: 760px; } .making__item { flex-basis: calc((100% - 22px) / 2); } }
 @media (max-width: 520px) { .making { max-width: 420px; } .making__item { flex-basis: 100%; } }
+
+/* v2.23 wide photo in a theme row */
+.theme__img--wide { aspect-ratio: 16 / 10; }
+.theme__img--wide img { object-position: 50% 40%; }
