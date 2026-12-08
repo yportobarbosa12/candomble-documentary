@@ -75,3 +75,6 @@ Marketing and education pages adapted from the Website and Communication Plan se
 
 ## v2.7 (7 Dec) Hero video
 - Added assets/video/hero.mp4 from Video_editado_sem_tela.mp4 (audio removed, 1280 wide, 30 fps, H.264, about 9 MB, 53 s loop. Re-encoded the same day at higher quality (CRF 25, slow preset, about 15 MB)). New hero-poster.jpg taken from the video.
+
+## v2.8 (7 Dec) Water accents
+- New blue tokens (--water, --water-deep, --water-soft). Wave line under centered titles, wave edge at the bottom of the hero, blue top border on cards and stats, blue in the progress bar, timeline bar, eyebrow drops, orixá cards and highlight boxes.

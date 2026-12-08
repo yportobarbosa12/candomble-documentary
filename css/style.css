@@ -749,3 +749,46 @@ main:focus { outline: none; }
 .refs__box[open] .refs__btn::after { content: " \2212"; }
 .refs__box .refs__list, .refs__box > p { text-align: left; }
 .refs__box > p { margin-top: 1.4rem; }
+
+/* ==========================================================
+   v2.8 Water accents (blue details)
+   ========================================================== */
+:root { --water: #3fb0d4; --water-deep: #17718f; --water-soft: rgba(63,176,212,.16); }
+
+.progress { background: linear-gradient(90deg, var(--water), var(--leaf), var(--sun), var(--clay)); }
+
+/* Wave under centered section titles */
+.section h2.center::after {
+  content: ""; display: block; width: 84px; height: 14px; margin: 14px auto 0;
+  background: no-repeat center / contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 84 14'%3E%3Cpath d='M2 7c5-6 10-6 15 0s10 6 15 0 10-6 15 0 10 6 15 0 10-6 15 0' fill='none' stroke='%233fb0d4' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+.section--sand h2.center::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 84 14'%3E%3Cpath d='M2 7c5-6 10-6 15 0s10 6 15 0 10-6 15 0 10 6 15 0 10-6 15 0' fill='none' stroke='%2317718f' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+
+/* Wave edge at the bottom of the hero, blending into the sand section */
+.hero::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 54px; z-index: 1; pointer-events: none;
+  background: var(--sand);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 54' preserveAspectRatio='none'%3E%3Cpath d='M0 28c120 24 240 24 360 0s240-24 360 0 240 24 360 0 240-24 360 0v26H0z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 54' preserveAspectRatio='none'%3E%3Cpath d='M0 28c120 24 240 24 360 0s240-24 360 0 240 24 360 0 240-24 360 0v26H0z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+.hero__scroll, .hero__pause, .hero__content { z-index: 3; }
+
+/* Blue touches on cards, stats, timeline and links */
+.explain__card, .stat { border-top: 4px solid var(--water-deep); }
+.section--forest .explain__card, .section--dark .explain__card { border-top-color: var(--water); }
+.era-track::after { background: linear-gradient(90deg, var(--water), var(--sun)); }
+.era.is-active .era__year { color: var(--water); }
+.era__fact { border-color: rgba(63,176,212,.45); background: var(--water-soft); }
+.era__fact strong { color: var(--water); }
+.orixa { border-top: 3px solid var(--water); }
+.syncretism { background: var(--water-soft); border-color: rgba(63,176,212,.5); }
+.syncretism h3 { color: var(--water); }
+.section--sand .explain__note { background: rgba(63,176,212,.16); border-color: rgba(23,113,143,.45); }
+.privacy-card__icon { background: var(--water); }
+.privacy-card h3 { color: var(--water); }
+.refs__list a, .section--sand p a { text-decoration-color: var(--water-deep); text-underline-offset: 3px; }
+.eyebrow::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 10px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: var(--water); vertical-align: 1px; }
+.section--sand .eyebrow::before { background: var(--water-deep); }
+.hero .eyebrow::before, .page-hero .eyebrow::before { background: var(--water); }
