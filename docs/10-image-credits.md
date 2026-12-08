@@ -51,3 +51,8 @@ Rule from the filmmaker: a photo is used in one section only (the Gallery is the
 | junior.jpg | Home (people), team.html | sent by the filmmaker (IMG_6756); photographer and permission to confirm |
 | community.jpg | Home (people), team.html | frame from the film (screenshot, player bar cropped out) |
 | miguel-rosas.jpg | Home (people), team.html | frame from the film (screenshot) |
+| bts-interview-throne.jpg | Behind the scenes | phone photo sent by the filmmaker (IMG_7231); photographer to confirm |
+| bts-filming-sea.jpg | Behind the scenes | phone photo sent by the filmmaker (IMG_7207); photographer to confirm |
+| bts-market-street.jpg | Behind the scenes | phone photo sent by the filmmaker (IMG_7172); market location to confirm |
+| bts-market-beads.jpg | Behind the scenes | phone photo sent by the filmmaker (IMG_7169); market location to confirm |
+| bts-market-shelves.jpg | Behind the scenes | phone photo sent by the filmmaker (IMG_7171); market location to confirm |

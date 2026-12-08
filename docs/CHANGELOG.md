@@ -91,5 +91,10 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
 
+## v2.14 (behind the scenes)
+- Five phone photos added to Behind the scenes: interview setup in the garden, filming at the water's edge, and three market shots (beads and raffia, cowries and saints, street stall).
+- Video clip placeholders removed from this section, since no videos will be shown there.
+- Photos are shown whole, in rows of three, with captions and the enlarge view.
+
 ## v2.13 (7 Dec)
 - miguel-rosas.jpg added (film frame of a person in white lace seen from behind in the forest, arms open). Used on the home page and team.html.
