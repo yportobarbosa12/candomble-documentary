@@ -91,6 +91,9 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
 
+## v2.26 (São Paulo photo, temporary)
+- Hillside photo added to the São Paulo tab of Two terreiros. It is a watermarked Adobe Stock preview (1000 x 660), so it works as a placeholder only. It needs a license or a replacement before the site is made public.
+
 ## v2.25 (Salvador photo)
 - New photo of the Salvador coast (IMG_4199_editada) replaces the earlier street photo in the Salvador, Bahia tab of Two terreiros. The earlier photo was not confirmed to be from the terreiro, so it was taken out.
 

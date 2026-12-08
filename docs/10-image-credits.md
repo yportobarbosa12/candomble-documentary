@@ -66,3 +66,4 @@ Note: the filmmaker holds signed release forms from the people who appear in the
 | intolerance-candle-ritual.jpg | Home (theme 04, Intolerance) | file name suggests it came from a web article on religious intolerance (intolerancia-religiosa-umbanda-candomble-racismo-15.webp); photographer, publication and license UNKNOWN. Confirm, or replace with a film frame or a licensed photo before public use |
 | buzios-board.jpg | Home (theme 02, Búzios) | frame from the film (screenshot, black bars, player controls and subtitle cropped out); replaces buzios-candle.jpg, which is now unused |
 | salvador-coast.jpg | Home (Two terreiros, Salvador tab) | photo by Yasmin Barbosa (IMG_4199_editada); replaces bahia-terreiro.jpg, now unused |
+| sao-paulo-hillside.jpg | Home (Two terreiros, São Paulo tab) | Adobe Stock preview (file 1000_F_353670450_...), watermarked. NOT LICENSED. Buy the license or replace with the filmmaker's own footage or a free-license photo before public use |
