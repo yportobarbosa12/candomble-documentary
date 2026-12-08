@@ -30,3 +30,21 @@ Status key: **own** = filmmaker's footage or photo, **stock** = Adobe Stock (lic
 - The edit-suite crop removes the monitor label with network details.
 - Web copies are resized to 1800 px on the long side. Originals stay with the filmmaker.
 | poster.jpg | Original design by Yasmin, photo from the film, Northwestern Qatar logo on the poster (confirm permission to use the logo publicly) |
+
+## Added 7 Dec (v2.9), all sent by the filmmaker. Source and permission still to confirm
+| File | Used on | Notes |
+|---|---|---|
+| gallery/fire-bowl-beads.jpg | Home, Four ways (dance and the orixás) | photographer and permission |
+| gallery/buzios-ritual-candles.jpg | Home, Four ways (búzios) | looks like stock or generated; confirm license |
+| gallery/terreiro-circle-candles.jpg | Home, Four ways (community) | photographer (file name: Terreiro-de-Candomble-Espaco-de-Axe) |
+| gallery/iemanja-offering-sea.jpg | Home, Offerings | Getty Images (file name: yemanja-rio-brazil-gettyimages-ze-martinusso), license needed |
+| gallery/flowers-blue-headwrap.jpg | Home, Offerings | news photo (file name: textocandomblefeliperuffinocapa), credit needed |
+| gallery/orixa-red-black-cowrie.jpg, gallery/raffia-orixa-xaxara.jpg | Home, Adornment | Instagram screenshots, photographer and permission |
+| gallery/priestesses-menininha.jpg | Home, Roots in time 1976 | archive (file name: Bahia-Mae-Menininha-and-Candomble-priestesses), credit needed |
+| gallery/raffia-orixa-terreiro.jpg, gallery/raffia-orixa-white-room.jpg | Learn | Instagram screenshots, photographer and permission |
+| gallery/leaves-ritual.jpg | Learn, ceremony | Instagram screenshot, photographer and permission |
+| gallery/head-shaving-bw.jpg | Learn, ceremony | source unknown (file name: img-14-b-1.webp) |
+| gallery/walking-into-water.jpg | Learn, ceremony | screenshot, possibly a film frame; confirm |
+| gallery/archive-raffia-bw.jpg | Learn, archive | World Digital Library item 2754 (Library of Congress); confirm credit |
+
+Rule from the filmmaker: a photo is used in one section only (the Gallery is the only place that repeats photos).

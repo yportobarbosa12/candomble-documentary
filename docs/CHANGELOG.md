@@ -78,3 +78,6 @@ Marketing and education pages adapted from the Website and Communication Plan se
 
 ## v2.8 (7 Dec) Water accents
 - New blue tokens (--water, --water-deep, --water-soft). Wave line under centered titles, wave edge at the bottom of the hero, blue top border on cards and stats, blue in the progress bar, timeline bar, eyebrow drops, orixá cards and highlight boxes.
+
+## v2.9 (7 Dec) New photos
+- 14 photos from the filmmaker placed once each: themes (fire bowl, búzios, community circle), Offerings pair, Adornment pair, Roots 1976, learn (orixá cards Iemanjá and Omolu, roles, ceremony row, archive). Orixá cards without a real photo use a color gradient. Added Omolu card. Removed forest-leaves from the orixá cards.

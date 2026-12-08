@@ -720,7 +720,7 @@ main:focus { outline: none; }
 .split-learn { display: grid; grid-template-columns: minmax(260px, 420px) 1fr; gap: 56px; align-items: center; }
 .roles dt { font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; color: var(--forest); margin-top: 1.2em; }
 .roles dd { margin: .2em 0 0; line-height: 1.65; }
-.orixa-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.orixa-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
 .orixa { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.16); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; }
 .orixa__img { aspect-ratio: 4 / 3; min-height: 0; border-radius: 0; cursor: zoom-in; }
 .orixa__img--blank { background: linear-gradient(135deg, #1a1a1a, #b3262b); }
@@ -792,3 +792,13 @@ main:focus { outline: none; }
 .eyebrow::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 10px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: var(--water); vertical-align: 1px; }
 .section--sand .eyebrow::before { background: var(--water-deep); }
 .hero .eyebrow::before, .page-hero .eyebrow::before { background: var(--water); }
+
+/* v2.9 photo rows */
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 40px auto 0; max-width: 960px; }
+.pair__img { aspect-ratio: 4 / 3; min-height: 0; cursor: zoom-in; }
+.trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 36px; }
+.trio__img { aspect-ratio: 4 / 3; min-height: 0; cursor: zoom-in; }
+.archive--one { display: block; max-width: 520px; margin: 0 auto; }
+.archive--one .archive__item { margin: 0; cursor: zoom-in; }
+.orixa__img--blank { min-height: 0; }
+@media (max-width: 700px) { .pair, .trio { grid-template-columns: 1fr; } }
