@@ -91,6 +91,9 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
 
+## v2.30 (Learn page fix)
+- Fixed a broken spot in "What happens in a ceremony" on the Learn page: stray characters (\1\n and \n) were showing on screen and the three photos below the cards had collapsed into small thumbnails. The photos are back to full size and the three cards now fill the row.
+
 ## v2.29 (gallery)
 - "Inside the terreiro" photo removed from the Gallery (it stays in Roots in Time, where it is also used).
 - With nine photos left, the last one (cowrie headdress) is centered on its row when "All" is selected, so the grid has no empty corner.
