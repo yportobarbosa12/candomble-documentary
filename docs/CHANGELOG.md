@@ -84,3 +84,6 @@ Marketing and education pages adapted from the Website and Communication Plan se
 
 ## v2.10 (7 Dec) People
 - Added junior.jpg (Júnior Silva portrait) and community.jpg (followers with a flower basket at the sea). Both show on the home page and on team.html. Alt text written. Miguel Rosas portrait still pending.
+
+## v2.11 (7 Dec)
+- Búzios theme photo replaced by the candle frame (buzios-candle.jpg). Removed buzios-ritual-candles.jpg.

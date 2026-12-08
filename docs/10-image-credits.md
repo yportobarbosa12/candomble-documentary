@@ -35,7 +35,7 @@ Status key: **own** = filmmaker's footage or photo, **stock** = Adobe Stock (lic
 | File | Used on | Notes |
 |---|---|---|
 | gallery/fire-bowl-beads.jpg | Home, Four ways (dance and the orixás) | photographer and permission |
-| gallery/buzios-ritual-candles.jpg | Home, Four ways (búzios) | looks like stock or generated; confirm license |
+| gallery/buzios-candle.jpg | Home, Four ways (búzios) | screenshot sent by the filmmaker (likely a film frame); confirm. The earlier búzios photo was removed |
 | gallery/terreiro-circle-candles.jpg | Home, Four ways (community) | photographer (file name: Terreiro-de-Candomble-Espaco-de-Axe) |
 | gallery/iemanja-offering-sea.jpg | Home, Offerings | Getty Images (file name: yemanja-rio-brazil-gettyimages-ze-martinusso), license needed |
 | gallery/flowers-blue-headwrap.jpg | Home, Offerings | news photo (file name: textocandomblefeliperuffinocapa), credit needed |
