@@ -91,6 +91,9 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
 
+## v2.33 (cache fix)
+- Added a version tag to the stylesheet and script links on every page, so browsers load the newest files instead of an older saved copy. This is why an earlier change (the whole-photo Palms and sea band) could still look zoomed in after publishing.
+
 ## v2.32 (Palms and sea photo shown whole)
 - The Bahia photo band ("Sea, palms and sky") no longer crops and zooms the photo. It now shows the whole picture with the beach, in the 3:2 shape of the original, and the scroll zoom is off for this band. Replaced the file with the full-resolution original (2576 x 1717) instead of the earlier 2000 px copy, for sharper detail.
 
