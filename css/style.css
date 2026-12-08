@@ -819,3 +819,6 @@ img[src$="miguel-rosas.jpg"] { object-position: 52% 50%; }
 .premiere__text h3 { margin: 6px 0 12px; }
 .premiere__text p { max-width: 46ch; }
 @media (max-width: 700px) { .premiere { grid-template-columns: 1fr; gap: 22px; justify-items: center; text-align: center; } .premiere__video { max-width: 300px; } }
+
+/* v2.20 video inside behind the scenes */
+.making__video { display: block; width: 100%; aspect-ratio: 9 / 16; max-height: 78vh; object-fit: contain; background: #000; border-radius: 14px; }

@@ -62,3 +62,4 @@ Note: the filmmaker holds signed release forms from the people who appear in the
 | director.jpg | Home (Director's statement), team.html | studio portrait of Yasmin Barbosa (file PHOTO-2026-10-28); photographer and permission to confirm |
 | bts-premiere-poster.jpg | Behind the scenes | phone photo (IMG_2081.DNG) of the director next to the poster; photographer to confirm, event details to confirm |
 | bts-camera-screen.jpg, bts-interview-setup.jpg | Behind the scenes | phone photos by Yasmin Barbosa (IMG_6692, IMG_6700); release forms held |
+| behind-editing.mp4, behind-editing-poster.jpg | Behind the scenes | phone video by Yasmin Barbosa (IMG_0848) of the edit suite; footage on screen is from the film |
