@@ -81,3 +81,6 @@ Marketing and education pages adapted from the Website and Communication Plan se
 
 ## v2.9 (7 Dec) New photos
 - 14 photos from the filmmaker placed once each: themes (fire bowl, búzios, community circle), Offerings pair, Adornment pair, Roots 1976, learn (orixá cards Iemanjá and Omolu, roles, ceremony row, archive). Orixá cards without a real photo use a color gradient. Added Omolu card. Removed forest-leaves from the orixá cards.
+
+## v2.10 (7 Dec) People
+- Added junior.jpg (Júnior Silva portrait) and community.jpg (followers with a flower basket at the sea). Both show on the home page and on team.html. Alt text written. Miguel Rosas portrait still pending.
