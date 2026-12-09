@@ -15,7 +15,7 @@ Status key: **own** = filmmaker's footage or photo, **stock** = Adobe Stock (lic
 | gallery/ceremony-offerings.jpg | Gallery | archive (Wikimedia, "candomble culto") | photographer and license |
 | gallery/blessing-black-and-white.jpg | Gallery | unknown (IMG_5052.png) | photographer and permission |
 | film-still.jpg, gallery/forest-leaves.jpg | Home, gallery | own (IMG_4071) | none |
-| bahia-terreiro.jpg, gallery/island-street.jpg | Home tab, gallery | own (IMG_4242) | island name |
+| bahia-terreiro.jpg, gallery/island-street.jpg | Home tab, gallery | own (IMG_4242) | island name set: Ilha da Barra do Gil |
 | gallery/edit-timeline.jpg | Gallery | own (IMG_1808, cropped) | none |
 | saopaulo-terreiro.jpg, gallery/edit-sao-paulo-title-card.jpg | Home tab, gallery | own (IMG_1889, cropped) | none |
 | archive/cabral-landing-painting.jpg | Learn | archive (Oscar Pereira da Silva, painting) | museum credit |

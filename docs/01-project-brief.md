@@ -11,7 +11,7 @@ Build a complete documentary website with code (HTML, CSS and JavaScript) for th
 - **Runtime:** 14 minutes
 - **Year filmed:** 2024
 - **Director and editor:** Yasmin Barbosa
-- **Locations:** a terreiro on an island in Salvador, Bahia, and a terreiro in Itaquera, a favela in the East Zone of São Paulo
+- **Locations:** a terreiro on the Ilha da Barra do Gil, an island across the bay from Salvador, Bahia, and a terreiro in Itaquera, a favela in the East Zone of São Paulo
 - **People in the film:** Miguel Rosas, Júnior and followers of both terreiros
 - **Angle:** shows how the religion is practiced in each place. In Bahia it is lived more peacefully. In São Paulo there is more persecution. The film shows dances and the game of búzios. The main character is Candomblé itself, and the film also addresses religious intolerance.
 

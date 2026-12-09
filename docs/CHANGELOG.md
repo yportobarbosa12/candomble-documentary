@@ -91,6 +91,9 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
 
+## v2.42 (island name)
+- The island where the first terreiro was filmed is now named Ilha da Barra do Gil. Changed in the home page intro, the Two Terreiros panel title (was "An island in Salvador") and the Learn page comparison text. The panel tag now reads "Near Salvador, Bahia". I read "Ilhada da Barra do Gil" as "Ilha da Barra do Gil"; she should confirm the spelling. A web search places Barra do Gil on Itaparica Island, in the municipality of Vera Cruz, across the bay from Salvador, which is why the text says "across the bay from Salvador".
+
 ## v2.41 (director bio, marketing background)
 - Team page: a third paragraph in the director bio covers her marketing background: PR and marketing at Snoonu (Qatar), internal communications at Unilever with a focus on AI, marketing with the Office of the Provost at UNR, and the strategic communication and PR track of her M.A. All facts came from her. She should check the wording.
 

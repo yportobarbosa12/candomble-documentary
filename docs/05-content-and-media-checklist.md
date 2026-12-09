@@ -24,7 +24,7 @@ Tip: export photos at about 1600 px on the long side as JPG. Keep each file unde
 
 ## Text
 
-- [ ] Name of the island in Salvador
+- [x] Name of the island near Salvador: Ilha da Barra do Gil (given by Yasmin, 9 Dec)
 - [ ] Role and a short quote for Miguel Rosas
 - [ ] Role and a short quote for Júnior
 - [ ] Director's statement in Yasmin's own words (the current text is a draft)
