@@ -91,6 +91,9 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
 
+## v2.41 (director bio, marketing background)
+- Team page: a third paragraph in the director bio covers her marketing background: PR and marketing at Snoonu (Qatar), internal communications at Unilever with a focus on AI, marketing with the Office of the Provost at UNR, and the strategic communication and PR track of her M.A. All facts came from her. She should check the wording.
+
 ## v2.40 (no empty placeholders on Team and Press)
 - Team page: Miguel Rosas and Júnior Silva now have a short bio each. Both use only facts already on the site: who they are, which terreiro they lead, that they appear in the film and speak about their faith with the followers of their house. No dates, places or life details were invented. Their own words and history can replace these when they approve them.
 - Home page: the empty "What people are saying" block is now "Tell us what you thought", with a note that the film was first shown at Northwestern University and a button to the contact form. I did not write review quotes, because they would be invented voices. Real quotes go here only when an audience member agrees to be quoted.
