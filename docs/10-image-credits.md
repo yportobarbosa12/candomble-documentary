@@ -85,3 +85,5 @@ Note: the filmmaker holds signed release forms from the people who appear in the
 | archive/archive-beaded-face-veil.jpg | Learn (Old photographs) | scan from a printed source, unknown; credit and license NOT verified |
 
 | orixa-iansa-copper-crown.jpg | Learn (Orixás, Iansã) | sent by Yasmin on 9 Dec (file name: images_7.jpeg). Source, photographer and license NOT confirmed. Very small (336x595), so it looks soft when enlarged. |
+| bts-screening-poster-easel.jpg | Home (Behind the scenes) | photo by Yasmin Barbosa (IMG_1949) of the poster on an easel at the Northwestern screening. The poster itself reads "Yasmin Dianni", still to be corrected in the poster file. |
+| behind-screening.mp4, behind-screening-poster.jpg | Home (Behind the scenes) | phone video by Yasmin Barbosa (IMG_7208, 14 s): filming at the water's edge on the beach. Converted from HEVC to H.264, 720x1280, 6.6 MB. Poster frame taken at 3 s. |

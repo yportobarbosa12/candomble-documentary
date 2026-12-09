@@ -91,6 +91,9 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
 
+## v2.46 (two more Behind the scenes items)
+- Added the beach filming video (IMG_7208, converted to H.264 720x1280, 6.6 MB, no autoplay) and the photo of the poster on the easel at the screening to Behind the scenes. The video sits before "On the camera screen". The poster photo closes the section, so it does not sit next to the other poster photo. The section now has 13 items.
+
 ## v2.45 (Iansã photo)
 - Added the copper crown and burgundy headwrap photo to the Iansã card on the Learn page (`orixa-iansa-copper-crown.jpg`), replacing the blank gradient. Only Exu is still without a photo. The image is small (336x595); source and license are unconfirmed.
 
