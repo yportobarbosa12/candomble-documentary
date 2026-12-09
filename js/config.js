@@ -16,7 +16,7 @@ window.SITE_CONFIG = {
 
   // Optional: Google Analytics 4 measurement ID, for example "G-XXXXXXXXXX".
   // Leave empty to keep analytics off. When set, visitors see a consent notice first.
-  GA_ID: "",
+  GA_ID: "G-BW21D9C70W",
 
   // Email that receives form entries through FormSubmit (no account needed).
   // The first time someone sends a form, FormSubmit emails this address once to confirm it.

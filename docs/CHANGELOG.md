@@ -91,6 +91,9 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
 
+## v2.47 (Google Analytics on)
+- Created a new Google Analytics 4 account ("Candomble Roots of Faith"), property and web data stream for the GitHub Pages URL, separate from the other property in Yasmin's login. Measurement ID `G-BW21D9C70W` is now in `js/config.js` (`GA_ID`). Analytics still loads only after the visitor accepts the consent notice. Data sharing with Google was left off. Reports can take 24 to 48 hours; Realtime is immediate.
+
 ## v2.46 (two more Behind the scenes items)
 - Added the beach filming video (IMG_7208, converted to H.264 720x1280, 6.6 MB, no autoplay) and the photo of the poster on the easel at the screening to Behind the scenes. The video sits before "On the camera screen". The poster photo closes the section, so it does not sit next to the other poster photo. The section now has 13 items.
 

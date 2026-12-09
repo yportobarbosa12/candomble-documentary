@@ -11,6 +11,6 @@
 | JavaScript element | Already existed | Tabs, gallery filter, lightbox, counters, accordion, UTM builder |
 | Contact form or advanced feature | Already existed, made to send in place in v2.1 | #contact, #request |
 | Favicon | Added in v2.1 | assets/icons, favicon.ico |
-| Google Analytics | Built earlier, needs the GA4 ID | js/config.js (GA_ID) |
+| Google Analytics | Done (9 Dec): ID G-BW21D9C70W is in js/config.js | js/config.js (GA_ID) |
 | Accessibility and readability | Upgraded in v2.1 | docs/08 |
 | Testing on desktop, tablet, phone | Desktop and phone existed, tablet added in v2.1 | docs/08 |
