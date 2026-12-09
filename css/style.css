@@ -867,3 +867,7 @@ img[src$="miguel-rosas.jpg"] { object-position: 52% 50%; }
 
 /* Palms and sea band: photo fills the full width, leaning toward the beach */
 .band--full .band__media img { object-fit: cover; object-position: 50% 85%; }
+
+/* v2.35: orixá photos are portrait, so keep the head in the 4:3 card */
+.orixa__img img[src$="orixa-oxala-white-staff.jpg"] { object-position: 50% 24%; }
+.orixa__img img[src$="orixa-oxossi-green-crown.jpg"] { object-position: 50% 12%; }

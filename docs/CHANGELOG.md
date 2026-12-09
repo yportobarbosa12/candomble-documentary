@@ -91,6 +91,10 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
 
+## v2.35 (orixá photos)
+- Learn page, Orixás: photo added to Oxalá (dancer in white with a shell headdress and a white and silver staff) and to Oxóssi (dancer in a crown and green headband, raffia and dark green costume). I matched them by costume color, so she should confirm which orixá each photo shows. Both are small portrait files (335 x 597), framed on the head in the card and shown whole in the enlarge view.
+- Two more photos she sent (a black and white archive dancer and a dancer in yellow lace with a cowrie hat) are waiting for her to say which orixá they belong to.
+
 ## v2.34 (cleaner look and photo framing)
 - Removed the decorative extras: the wave under centered section titles, the small drop-shaped dots before section labels, and the three icons on the offering cards (What is an offering?, Why the water?, When and where). The wave edge at the bottom of the home banner stays.
 - Educators page: "Private links only" is now a bold heading with its text underneath, with no lock icon and no green box.

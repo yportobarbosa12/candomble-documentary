@@ -71,3 +71,5 @@ Note: the filmmaker holds signed release forms from the people who appear in the
 | bahia-palms-sea.jpg | Home (photo band before Adornment) | photo by Yasmin Barbosa (IMG_4214_editada) |
 | bahia-beach-shore.jpg | Gallery (Water) | photo by Yasmin Barbosa (IMG_4191_editada) |
 | bahia-boats-skyline.jpg | Gallery (Water) | photo by Yasmin Barbosa (IMG_4192_editada) |
+| gallery/orixa-oxala-white-staff.jpg | Learn (Orixás, Oxalá) | source unknown (image sent by Yasmin, saved from the web); credit and license NOT verified; low resolution |
+| gallery/orixa-oxossi-green-crown.jpg | Learn (Orixás, Oxóssi) | source unknown (image sent by Yasmin, saved from the web); credit and license NOT verified; low resolution |
