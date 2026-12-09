@@ -91,6 +91,14 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
 
+## v2.34 (cleaner look and photo framing)
+- Removed the decorative extras: the wave under centered section titles, the small drop-shaped dots before section labels, and the three icons on the offering cards (What is an offering?, Why the water?, When and where). The wave edge at the bottom of the home banner stays.
+- Educators page: "Private links only" is now a bold heading with its text underneath, with no lock icon and no green box.
+- The people of the terreiro: the community photo is framed on the followers, so their faces show.
+- Adornment photos (cowries and raffia dancers): tiles are now portrait (3:4) and start from the top, so the dancers show whole, with their faces.
+- Sea, palms and sky: the photo now fills the full width of the page with no green side bars, framed toward the beach and sand.
+- Stylesheet and script version tag moved to 2.34.
+
 ## v2.33 (cache fix)
 - Added a version tag to the stylesheet and script links on every page, so browsers load the newest files instead of an older saved copy. This is why an earlier change (the whole-photo Palms and sea band) could still look zoomed in after publishing.
 

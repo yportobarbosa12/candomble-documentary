@@ -847,3 +847,23 @@ img[src$="miguel-rosas.jpg"] { object-position: 52% 50%; }
 .band--full { height: min(66.67vw, 92vh); }
 .band--full .band__media img { object-fit: contain; transform: none !important; will-change: auto; }
 @media (max-width: 700px) { .band--full { height: 66.67vw; } }
+
+/* v2.34: calmer look. No decorative icons, wave dividers or dots. */
+.section h2.center::after, .section--sand h2.center::after { content: none; display: none; }
+.eyebrow::before, .section--sand .eyebrow::before, .hero .eyebrow::before, .page-hero .eyebrow::before { content: none; display: none; }
+.explain__icon { display: none; }
+
+/* Private links note: plain bold heading, no box and no lock */
+.privacy-card { background: none; box-shadow: none; padding: 0; border-radius: 0; display: block; margin-top: 28px; color: inherit; }
+.privacy-card h3 { color: var(--forest); font-weight: 800; font-size: 1.25rem; }
+.privacy-card p { color: inherit; }
+
+/* People of the terreiro: bring the group of followers into the frame */
+.people .media--portrait img[src$="community.jpg"] { object-position: 90% 50%; }
+
+/* Adornment photos: show the dancers whole, with faces */
+.pair__img { aspect-ratio: 3 / 4; }
+.pair__img img { object-position: 50% 8%; }
+
+/* Palms and sea band: photo fills the full width, leaning toward the beach */
+.band--full .band__media img { object-fit: cover; object-position: 50% 85%; }
