@@ -870,5 +870,6 @@ img[src$="miguel-rosas.jpg"] { object-position: 52% 50%; }
 
 /* v2.35: orixá photos are portrait, so keep the head in the 4:3 card */
 .orixa__img img[src$="orixa-oxala-white-staff.jpg"] { object-position: 50% 24%; }
-.orixa__img img[src$="orixa-oxossi-green-crown.jpg"] { object-position: 50% 12%; }
+.orixa__img img[src$="orixa-ogum-green-crown.jpg"] { object-position: 50% 12%; }
+.orixa__img img[src$="orixa-oxossi-cowrie-hat.jpg"] { object-position: 50% 30%; }
 .orixa__img img[src$="orixa-xango-archive-bw.jpg"] { object-position: 50% 65%; }

@@ -91,6 +91,9 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
 
+## v2.37 (orixá photos confirmed)
+- She confirmed the orixás. The dancer in the green crown and raffia costume now belongs to Ogum (moved from Oxóssi). The dancer in the cowrie and animal skin hat, yellow lace and turquoise beads is now on Oxóssi. The file for the green photo was renamed to orixa-ogum-green-crown.jpg. The hat photo (552 x 362) carries a photographer mark in the corner ("Adeloya Oju Egba"), so its credit and license still need checking.
+
 ## v2.36 (Xangô photo)
 - Learn page, Orixás: black and white archive photo of a dancer in a crown added to Xangô (she confirmed the orixá). Low resolution (450 x 470) and from an unknown source, so credit and license still need checking.
 
