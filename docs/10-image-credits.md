@@ -75,3 +75,11 @@ Note: the filmmaker holds signed release forms from the people who appear in the
 | gallery/orixa-ogum-green-crown.jpg | Learn (Orixás, Ogum) | source unknown (image sent by Yasmin, saved from the web); credit and license NOT verified; low resolution |
 | gallery/orixa-xango-archive-bw.jpg | Learn (Orixás, Xangô) | archive-style black and white photo, source unknown (sent by Yasmin); credit and license NOT verified; low resolution |
 | gallery/orixa-oxossi-cowrie-hat.jpg | Learn (Orixás, Oxóssi) | source unknown (sent by Yasmin); the image carries the mark "Adeloya Oju Egba"; credit and license NOT verified |
+| archive/archive-three-dancers.jpg | Learn (Old photographs) | archive print scan, source unknown (sent by Yasmin); credit and license NOT verified; frame trimmed |
+| archive/archive-striped-bodice.jpg | Learn (Old photographs) | file name pointed to Arquivo Nacional, Rio de Janeiro (code BR RJANRIO PH 0 FOT 05591); verify the record and its terms of use; scan edges trimmed |
+| archive/archive-ritual-dance-1962.jpg | Learn (Old photographs) | file name says a ritual dance in Bahia photographed in 1962, from a public history source; source NOT verified; 320 x 320 |
+| archive/archive-metal-visor-headdress.jpg | Learn (Old photographs) | file name says Candomblé in Rio; source and date NOT verified; this one looks recent, not historical |
+| archive/archive-two-raffia-dancers.jpg | Learn (Old photographs) | source unknown; credit and license NOT verified; 211 x 221 |
+| archive/archive-women-in-white.jpg | Learn (Old photographs) | source unknown; credit and license NOT verified |
+| archive/archive-lace-and-silver-portrait.jpg | Learn (Old photographs) | studio portrait, photographer and date unknown; credit and license NOT verified |
+| archive/archive-beaded-face-veil.jpg | Learn (Old photographs) | scan from a printed source, unknown; credit and license NOT verified |

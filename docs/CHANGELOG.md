@@ -91,6 +91,12 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
 
+## v2.38 (archive photos)
+- Learn page, "From the archive" is now "Old photographs": eight new black and white photos added to the raffia dancer already there, nine in all. They sit in a three column layout (two on tablets, one on phones) and every photo is shown whole, never cropped, with an enlarge view and a short caption.
+- The scans of the first two photos had a frame and a color strip around them, so I trimmed those edges. Nothing inside the pictures was changed.
+- Three of the photos are very small (320 x 320, 211 x 221, and 469 x 654 for the portrait), so they look soft when enlarged. The two smallest are shown at their natural size.
+- The "Bahia, 1962" caption comes from the original file name of that photo and should be confirmed.
+
 ## v2.37 (orixá photos confirmed)
 - She confirmed the orixás. The dancer in the green crown and raffia costume now belongs to Ogum (moved from Oxóssi). The dancer in the cowrie and animal skin hat, yellow lace and turquoise beads is now on Oxóssi. The file for the green photo was renamed to orixa-ogum-green-crown.jpg. The hat photo (552 x 362) carries a photographer mark in the corner ("Adeloya Oju Egba"), so its credit and license still need checking.
 

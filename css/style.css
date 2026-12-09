@@ -873,3 +873,12 @@ img[src$="miguel-rosas.jpg"] { object-position: 52% 50%; }
 .orixa__img img[src$="orixa-ogum-green-crown.jpg"] { object-position: 50% 12%; }
 .orixa__img img[src$="orixa-oxossi-cowrie-hat.jpg"] { object-position: 50% 30%; }
 .orixa__img img[src$="orixa-xango-archive-bw.jpg"] { object-position: 50% 65%; }
+
+/* v2.38: archive section as a masonry of whole photos */
+.archive--masonry { display: block; column-count: 3; column-gap: 18px; max-width: 1100px; margin: 0 auto; }
+.archive--masonry .archive__item { display: inline-block; width: 100%; margin: 0 0 18px; break-inside: avoid; cursor: zoom-in; }
+.archive--masonry .archive__item--small img { width: auto; max-width: 100%; margin: 0 auto; }
+.archive--masonry .archive__item--small { text-align: center; }
+.archive--masonry .archive__item--small figcaption { text-align: left; }
+@media (max-width: 900px) { .archive--masonry { column-count: 2; } }
+@media (max-width: 560px) { .archive--masonry { column-count: 1; } }
