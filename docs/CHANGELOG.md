@@ -91,6 +91,9 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
 
+## v2.45 (Iansã photo)
+- Added the copper crown and burgundy headwrap photo to the Iansã card on the Learn page (`orixa-iansa-copper-crown.jpg`), replacing the blank gradient. Only Exu is still without a photo. The image is small (336x595); source and license are unconfirmed.
+
 ## v2.44 (São Paulo photo)
 - The Itaquera, East Zone panel now uses the favela photo Yasmin sent (`sao-paulo-favela.jpg`, 1200x675, no watermark). New alt text. The old watermarked Adobe Stock preview was deleted from the site. Credit and license of the new photo are still unconfirmed (noted in `10-image-credits.md`).
 

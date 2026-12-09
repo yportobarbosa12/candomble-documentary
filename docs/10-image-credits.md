@@ -83,3 +83,5 @@ Note: the filmmaker holds signed release forms from the people who appear in the
 | archive/archive-women-in-white.jpg | Learn (Old photographs) | source unknown; credit and license NOT verified |
 | archive/archive-lace-and-silver-portrait.jpg | Learn (Old photographs) | studio portrait, photographer and date unknown; credit and license NOT verified |
 | archive/archive-beaded-face-veil.jpg | Learn (Old photographs) | scan from a printed source, unknown; credit and license NOT verified |
+
+| orixa-iansa-copper-crown.jpg | Learn (Orixás, Iansã) | sent by Yasmin on 9 Dec (file name: images_7.jpeg). Source, photographer and license NOT confirmed. Very small (336x595), so it looks soft when enlarged. |

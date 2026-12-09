@@ -888,3 +888,6 @@ img[src$="miguel-rosas.jpg"] { object-position: 52% 50%; }
 .pair__img--wide { aspect-ratio: 4 / 3; }
 .pair__img--wide img[src$="iemanja-offering-sea.jpg"] { object-position: 50% 22%; }
 .pair__img--wide img[src$="flowers-blue-headwrap.jpg"] { object-position: 50% 28%; }
+
+/* v2.45: Iansã photo */
+.orixa__img img[src$="orixa-iansa-copper-crown.jpg"] { object-position: 50% 58%; }
