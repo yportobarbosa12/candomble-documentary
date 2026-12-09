@@ -20,7 +20,7 @@ Checked on 9 Dec 2026 against the repo (commit v2.39). The site criteria are che
 | Presentation and slide deck | 100 | 10 to 12 minutes, engaging visuals, screenshots, clear process | Not started (planned last) |
 
 ## Image rights to settle before the site is public
-- sao-paulo-hillside.jpg is a watermarked Adobe Stock preview, not licensed.
+- sao-paulo-favela.jpg replaced the watermarked Adobe Stock preview (9 Dec). Its credit and license are still unconfirmed.
 - Several web photos (intolerance, orixá cards, old photographs) have unknown credit and license. See docs/10-image-credits.md.
 
 ## Why this can support the bonus

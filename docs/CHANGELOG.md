@@ -91,6 +91,9 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
 
+## v2.44 (São Paulo photo)
+- The Itaquera, East Zone panel now uses the favela photo Yasmin sent (`sao-paulo-favela.jpg`, 1200x675, no watermark). New alt text. The old watermarked Adobe Stock preview was deleted from the site. Credit and license of the new photo are still unconfirmed (noted in `10-image-credits.md`).
+
 ## v2.43 (offering photos horizontal)
 - The two photos under the offerings (Gifts for Iemanjá, Flowers on the way to the sea) went back to the original horizontal 4:3 frame and size. Only these two changed; the other photo pair keeps its portrait frame. Crops are positioned to keep the ornament, the sea and the woman's face in view.
 
