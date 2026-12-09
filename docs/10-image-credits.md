@@ -73,3 +73,4 @@ Note: the filmmaker holds signed release forms from the people who appear in the
 | bahia-boats-skyline.jpg | Gallery (Water) | photo by Yasmin Barbosa (IMG_4192_editada) |
 | gallery/orixa-oxala-white-staff.jpg | Learn (Orixás, Oxalá) | source unknown (image sent by Yasmin, saved from the web); credit and license NOT verified; low resolution |
 | gallery/orixa-oxossi-green-crown.jpg | Learn (Orixás, Oxóssi) | source unknown (image sent by Yasmin, saved from the web); credit and license NOT verified; low resolution |
+| gallery/orixa-xango-archive-bw.jpg | Learn (Orixás, Xangô) | archive-style black and white photo, source unknown (sent by Yasmin); credit and license NOT verified; low resolution |

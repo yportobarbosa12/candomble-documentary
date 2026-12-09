@@ -91,6 +91,9 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
 
+## v2.36 (Xangô photo)
+- Learn page, Orixás: black and white archive photo of a dancer in a crown added to Xangô (she confirmed the orixá). Low resolution (450 x 470) and from an unknown source, so credit and license still need checking.
+
 ## v2.35 (orixá photos)
 - Learn page, Orixás: photo added to Oxalá (dancer in white with a shell headdress and a white and silver staff) and to Oxóssi (dancer in a crown and green headband, raffia and dark green costume). I matched them by costume color, so she should confirm which orixá each photo shows. Both are small portrait files (335 x 597), framed on the head in the card and shown whole in the enlarge view.
 - Two more photos she sent (a black and white archive dancer and a dancer in yellow lace with a cowrie hat) are waiting for her to say which orixá they belong to.
