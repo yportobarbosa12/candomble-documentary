@@ -91,6 +91,10 @@ Marketing and education pages adapted from the Website and Communication Plan se
 ## v2.12 (7 Dec)
 - community.jpg replaced by a frame from the film (video player bar cropped out). Previous community photo (beach flowers) is no longer used on the site.
 
+## v2.39 (accessibility fix and rubric check)
+- The archive photo cards added in v2.38 used a button role on a figure element, which the accessibility test flags as a minor issue. They are now plain boxes with a caption paragraph. The test is clean again on every page.
+- docs/12-rubric-check.md rewritten with the current status of each criterion, the open items and the two deliverables still to do.
+
 ## v2.38 (archive photos)
 - Learn page, "From the archive" is now "Old photographs": eight new black and white photos added to the raffia dancer already there, nine in all. They sit in a three column layout (two on tablets, one on phones) and every photo is shown whole, never cropped, with an enlarge view and a short caption.
 - The scans of the first two photos had a frame and a color strip around them, so I trimmed those edges. Nothing inside the pictures was changed.

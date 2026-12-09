@@ -882,3 +882,4 @@ img[src$="miguel-rosas.jpg"] { object-position: 52% 50%; }
 .archive--masonry .archive__item--small figcaption { text-align: left; }
 @media (max-width: 900px) { .archive--masonry { column-count: 2; } }
 @media (max-width: 560px) { .archive--masonry { column-count: 1; } }
+.archive__cap { margin: 0; padding: 12px 16px 16px; font-size: .92rem; line-height: 1.5; opacity: .92; text-align: left; }
